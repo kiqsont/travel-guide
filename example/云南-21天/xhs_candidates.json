@@ -1,0 +1,540 @@
+{
+  "success": true,
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T23:03:39+08:00",
+  "platform": "xiaohongshu",
+  "channel": "spider_xhs",
+  "queries": [
+    "云南旅游攻略",
+    "大理洱海攻略",
+    "丽江玉龙雪山攻略",
+    "香格里拉旅游攻略",
+    "稻城亚丁攻略"
+  ],
+  "count": 29,
+  "errors": [],
+  "items": [
+    {
+      "id": "xhs-69f0a31a000000001a036295",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "如果去云南只推荐一个地方，那一定是这里！！！",
+      "author": "陈小凡",
+      "author_id": "5e78748700000000010034fd",
+      "url": "https://www.xiaohongshu.com/explore/69f0a31a000000001a036295?xsec_token=AB9XvksCqdwJddvfNdPpjsi4gdMu0Sfly1WSS2Hxabz_4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 37983,
+        "collects": 28655,
+        "comments": 870,
+        "shares": 15977
+      },
+      "media_type": "note",
+      "text": "如果去云南只推荐一个地方，那一定是这里！！！"
+    },
+    {
+      "id": "xhs-6902041b0000000005032d99",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "被《国家地理》评为“云南最后的秘境”太美了",
+      "author": "李慕白",
+      "author_id": "5d046358000000001003e25e",
+      "url": "https://www.xiaohongshu.com/explore/6902041b0000000005032d99?xsec_token=ABE487Fh1EtKH_a89wKEyait9aTdThtN4RQTiOTLfpzPw=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 28975,
+        "collects": 10738,
+        "comments": 460,
+        "shares": 2963
+      },
+      "media_type": "note",
+      "text": "被《国家地理》评为“云南最后的秘境”太美了"
+    },
+    {
+      "id": "xhs-65c73f1d000000002d0032c2",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "一图看懂洱海怎么玩，住哪！",
+      "author": "青沐旅行",
+      "author_id": "65597d2f000000000802d160",
+      "url": "https://www.xiaohongshu.com/explore/65c73f1d000000002d0032c2?xsec_token=ABrY6ILOo0rtT804JC30hRuR2yB6Sa15Im6NxWv6jUxco=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 24221,
+        "collects": 24436,
+        "comments": 1056,
+        "shares": 10370
+      },
+      "media_type": "note",
+      "text": "一图看懂洱海怎么玩，住哪！"
+    },
+    {
+      "id": "xhs-642aaeb20000000013014de1",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "大学生云南旅游之丽江—香格里拉保姆级攻略！",
+      "author": "浆果甜甜依",
+      "author_id": "5c1a8269000000000701044f",
+      "url": "https://www.xiaohongshu.com/explore/642aaeb20000000013014de1?xsec_token=ABh-8_19IGl4m9gPGcPzuvEBvsoTtGgucr6nFYW3wDcA0=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 17351,
+        "collects": 14107,
+        "comments": 344,
+        "shares": 3202
+      },
+      "media_type": "note",
+      "text": "大学生云南旅游之丽江—香格里拉保姆级攻略！"
+    },
+    {
+      "id": "xhs-69e0ad83000000001a02710f",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "帮粉丝优化一篇云南旅游攻略，全篇避雷干货",
+      "author": "阿牛在滇疯",
+      "author_id": "5d244f3d0000000016035775",
+      "url": "https://www.xiaohongshu.com/explore/69e0ad83000000001a02710f?xsec_token=ABUQ_U_Aj4o5NocOyvUCYu4P_UrNPXcIJTpBM0nkH2D_E=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 17148,
+        "collects": 21910,
+        "comments": 507,
+        "shares": 4097
+      },
+      "media_type": "note",
+      "text": "帮粉丝优化一篇云南旅游攻略，全篇避雷干货"
+    },
+    {
+      "id": "xhs-6a4a4bae000000001101a557",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "店员：这个很毒！千万不能偷吃啊！！！",
+      "author": "一碗叉烧又",
+      "author_id": "6736e6cb0000000008009e56",
+      "url": "https://www.xiaohongshu.com/explore/6a4a4bae000000001101a557?xsec_token=AByxxKIg7YPEUSPyvkM0f8KPVhtZNuUTWXHjaxasuqtZo=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 15767,
+        "collects": 1699,
+        "comments": 93,
+        "shares": 136
+      },
+      "media_type": "note",
+      "text": "店员：这个很毒！千万不能偷吃啊！！！"
+    },
+    {
+      "id": "xhs-696d0402000000001a034e0f",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "大理海西线交通攻略",
+      "author": "ush_iqi",
+      "author_id": "5f773549000000000101d30d",
+      "url": "https://www.xiaohongshu.com/explore/696d0402000000001a034e0f?xsec_token=AB9fqSsN9XKXtEXoUPTEnBW0lSaZ4_L5sXCtXLJk_o6Y4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 13228,
+        "collects": 13244,
+        "comments": 551,
+        "shares": 4871
+      },
+      "media_type": "note",
+      "text": "大理海西线交通攻略"
+    },
+    {
+      "id": "xhs-68f8f8e4000000000300c77c",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "环洱海根本不用租车！",
+      "author": "Echo",
+      "author_id": "5dc0e6e00000000001007f1b",
+      "url": "https://www.xiaohongshu.com/explore/68f8f8e4000000000300c77c?xsec_token=ABQtG5BuKaB7CjyN4F-WeaWc4A80kCGYLpJZqc4P5oJhY=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 8605,
+        "collects": 11654,
+        "comments": 282,
+        "shares": 3143
+      },
+      "media_type": "note",
+      "text": "环洱海根本不用租车！"
+    },
+    {
+      "id": "xhs-6985584d000000000c036f2d",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "大理最强洱海游玩攻略",
+      "author": "再叫打断你腿",
+      "author_id": "5bc890fa6f1973000198ae9a",
+      "url": "https://www.xiaohongshu.com/explore/6985584d000000000c036f2d?xsec_token=AB42Eirc0LBr0y5e0RWpx4Ni2bHOxIVZTyJgBgL4DSOxI=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 7743,
+        "collects": 6519,
+        "comments": 156,
+        "shares": 2245
+      },
+      "media_type": "note",
+      "text": "大理最强洱海游玩攻略"
+    },
+    {
+      "id": "xhs-6a089d9c000000003502e124",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "沉浸式手绘｜大理旅游地图🗺️P人狂喜",
+      "author": "Unicorn",
+      "author_id": "6049f5fc00000000010059db",
+      "url": "https://www.xiaohongshu.com/explore/6a089d9c000000003502e124?xsec_token=AB9zZt7LbSyDuu3SSAqCIcwPFg2h1E1B0DkQZ2A8DVD50=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 7105,
+        "collects": 4428,
+        "comments": 0,
+        "shares": 2516
+      },
+      "media_type": "note",
+      "text": "沉浸式手绘｜大理旅游地图🗺️P人狂喜"
+    },
+    {
+      "id": "xhs-660a7a3c000000000401b212",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "还有人没有坐过大理的双层巴士游洱海吗！",
+      "author": "CG橙果环洱海观光巴士票务",
+      "author_id": "62d6476a000000000e00dcf6",
+      "url": "https://www.xiaohongshu.com/explore/660a7a3c000000000401b212?xsec_token=ABC6PIP14O3p9JCUoEYnScOJiQVUTcCHJQ_fxrbDVqVS0=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 4942,
+        "collects": 7052,
+        "comments": 982,
+        "shares": 4405
+      },
+      "media_type": "note",
+      "text": "还有人没有坐过大理的双层巴士游洱海吗！"
+    },
+    {
+      "id": "xhs-68dd09cc0000000007020852",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "玉龙雪山❗️不做攻略真的太多坑（含详细攻略",
+      "author": "Chopin Lin",
+      "author_id": "5e0f13cb00000000010080f8",
+      "url": "https://www.xiaohongshu.com/explore/68dd09cc0000000007020852?xsec_token=ABTz07DAWk19V0Co8unZP-Dmf94P4UL6lJrWiF0JxlQBU=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6913,
+        "collects": 8595,
+        "comments": 830,
+        "shares": 4092
+      },
+      "media_type": "note",
+      "text": "玉龙雪山❗️不做攻略真的太多坑（含详细攻略"
+    },
+    {
+      "id": "xhs-66d2e675000000001f0178ec",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "丽江拼车｜甘海子瑞士湖日照直达🌄稳出片",
+      "author": "胖金哥旅行",
+      "author_id": "6413a97800000000110236ea",
+      "url": "https://www.xiaohongshu.com/explore/66d2e675000000001f0178ec?xsec_token=AByF000AHk4N-Wg493XwqZ0hKKrGmXIM8IiVAiIPN1k4Q=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 5026,
+        "collects": 4989,
+        "comments": 1663,
+        "shares": 2254
+      },
+      "media_type": "note",
+      "text": "丽江拼车｜甘海子瑞士湖日照直达🌄稳出片"
+    },
+    {
+      "id": "xhs-695a5ad1000000001e0381dd",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "丽江5天满意到睡不着的行程攻略",
+      "author": "华淆",
+      "author_id": "5b2bb51011be1023ee86ba6b",
+      "url": "https://www.xiaohongshu.com/explore/695a5ad1000000001e0381dd?xsec_token=ABJYbyCZTneWSftt-oc2ZjN82CQGSbTvs-276xqz56kEs=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 4738,
+        "collects": 4585,
+        "comments": 182,
+        "shares": 1803
+      },
+      "media_type": "note",
+      "text": "丽江5天满意到睡不着的行程攻略"
+    },
+    {
+      "id": "xhs-69d87947000000001a031fd0",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "怕高反的友好旅行｜甘海子+云杉坪+蓝月谷",
+      "author": "A 🍟",
+      "author_id": "5d2852e3000000001601d5dc",
+      "url": "https://www.xiaohongshu.com/explore/69d87947000000001a031fd0?xsec_token=AB4Y-10A_7GtMId6zX2EqPDlH0xHS1pZWT2jYY-mhNi8c=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 4166,
+        "collects": 4624,
+        "comments": 191,
+        "shares": 1899
+      },
+      "media_type": "note",
+      "text": "怕高反的友好旅行｜甘海子+云杉坪+蓝月谷"
+    },
+    {
+      "id": "xhs-6ad19ff6000000001500e76a",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "玉龙雪山大吐槽🥵没做攻略真的全程瞎折腾",
+      "author": "山东街溜子在路上",
+      "author_id": "558ecf8be58d137ad02aca03",
+      "url": "https://www.xiaohongshu.com/explore/6ad19ff6000000001500e76a?xsec_token=ABsi_6ihvGvoLC_LvrEXGkVFUokwv_l6OsXeXXQqr6ZPQ=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 3994,
+        "collects": 4787,
+        "comments": 214,
+        "shares": 1285
+      },
+      "media_type": "note",
+      "text": "玉龙雪山大吐槽🥵没做攻略真的全程瞎折腾"
+    },
+    {
+      "id": "xhs-6b02505e000000002501c9e5",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "玉龙雪山不早起不累攻略",
+      "author": "落日冲冲",
+      "author_id": "5a1a6214db2e60617582f704",
+      "url": "https://www.xiaohongshu.com/explore/6b02505e000000002501c9e5?xsec_token=ABO7M8M0WypYQiB5uZS2T5ZVF9TwTuQcl391QUctcQ9Ro=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 3378,
+        "collects": 4336,
+        "comments": 281,
+        "shares": 2072
+      },
+      "media_type": "note",
+      "text": "玉龙雪山不早起不累攻略"
+    },
+    {
+      "id": "xhs-69650bcd000000002103390a",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "香格里拉旅游（3天2夜行程）不绕路打卡攻略！",
+      "author": "Zouya0",
+      "author_id": "5b8798417702e2000140a05c",
+      "url": "https://www.xiaohongshu.com/explore/69650bcd000000002103390a?xsec_token=AB4LNvlvwM9lwJ7ZwFFyX4-UeSsYfhRHSayyrKOUx9v1w=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 7567,
+        "collects": 6592,
+        "comments": 61,
+        "shares": 3460
+      },
+      "media_type": "note",
+      "text": "香格里拉旅游（3天2夜行程）不绕路打卡攻略！"
+    },
+    {
+      "id": "xhs-68e274540000000003038703",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "香格里拉松赞林寺超全攻略，必收藏！",
+      "author": "梨雪飞",
+      "author_id": "5a0061d74eacab539a28babc",
+      "url": "https://www.xiaohongshu.com/explore/68e274540000000003038703?xsec_token=ABMp5XxsUAvrqc1HVMdXGfOQzMtZzAiOYLwcJe6-zhKwQ=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6532,
+        "collects": 1533,
+        "comments": 84,
+        "shares": 1548
+      },
+      "media_type": "note",
+      "text": "香格里拉松赞林寺超全攻略，必收藏！"
+    },
+    {
+      "id": "xhs-6ab7df6e0000000015001528",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "🛵纳帕海+松赞林寺|免费全机位攻略(附路线",
+      "author": "Hinoo：）",
+      "author_id": "5c701d21000000001103513e",
+      "url": "https://www.xiaohongshu.com/explore/6ab7df6e0000000015001528?xsec_token=ABb-ZiFp9uaCC1U4FfZrK_tT_wHRyoZ0bJi2zVOD5YzH4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6414,
+        "collects": 7014,
+        "comments": 368,
+        "shares": 4428
+      },
+      "media_type": "note",
+      "text": "🛵纳帕海+松赞林寺|免费全机位攻略(附路线"
+    },
+    {
+      "id": "xhs-6a4e1f3f000000000f014b81",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "香格里拉从夯到拉",
+      "author": "泽之山川",
+      "author_id": "5fc4dceb00000000010090f2",
+      "url": "https://www.xiaohongshu.com/explore/6a4e1f3f000000000f014b81?xsec_token=ABZ2AvxrNEJriC8CCVGccXE2l883L5MyIhPQu2RACVMq4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6106,
+        "collects": 5760,
+        "comments": 361,
+        "shares": 3125
+      },
+      "media_type": "note",
+      "text": "香格里拉从夯到拉"
+    },
+    {
+      "id": "xhs-69d48f18000000001a02332c",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "一定要去的松赞林寺，但不一定要进景区",
+      "author": "巴扎嘿",
+      "author_id": "5f21843a0000000001008f10",
+      "url": "https://www.xiaohongshu.com/explore/69d48f18000000001a02332c?xsec_token=ABdFcwJBoy-nZfRoK05D1-4UhK1ykpUHYG6rrX1hpPkKY=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 5646,
+        "collects": 6038,
+        "comments": 369,
+        "shares": 2712
+      },
+      "media_type": "note",
+      "text": "一定要去的松赞林寺，但不一定要进景区"
+    },
+    {
+      "id": "xhs-6a26c969000000003501da08",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "香格里拉P人攻略（一个人旅游版）",
+      "author": "暴躁绿豆糕",
+      "author_id": "6280920e0000000015017310",
+      "url": "https://www.xiaohongshu.com/explore/6a26c969000000003501da08?xsec_token=AB1Ah2mmRXGPYk9E36EdtQEWo3ZVU75iLKJwX0k9uy68M=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 5073,
+        "collects": 4405,
+        "comments": 214,
+        "shares": 1143
+      },
+      "media_type": "note",
+      "text": "香格里拉P人攻略（一个人旅游版）"
+    },
+    {
+      "id": "xhs-68694b87000000002201e9ef",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "刚从川西回来，能救一个是一个...听劝！😭",
+      "author": "鱼儿旅行日记",
+      "author_id": "67e24f7f000000000d00a37f",
+      "url": "https://www.xiaohongshu.com/explore/68694b87000000002201e9ef?xsec_token=AByXO8nFl13KO-fJYdBBrM6LybAlYTxGW5X-cIyk2E3CY=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 5596,
+        "collects": 7385,
+        "comments": 98,
+        "shares": 2883
+      },
+      "media_type": "note",
+      "text": "刚从川西回来，能救一个是一个...听劝！😭"
+    },
+    {
+      "id": "xhs-692c5113000000001f00ce2a",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "在稻城亚丁，看到了中国最壮丽的秋天和冬天",
+      "author": "雨眠",
+      "author_id": "55a4c78967bc655877c12ee1",
+      "url": "https://www.xiaohongshu.com/explore/692c5113000000001f00ce2a?xsec_token=ABdAC_wjijtEGclygJX4T9OKjtvTE4qhQa48LJVk2rxxI=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 3518,
+        "collects": 1144,
+        "comments": 416,
+        "shares": 3013
+      },
+      "media_type": "note",
+      "text": "在稻城亚丁，看到了中国最壮丽的秋天和冬天"
+    },
+    {
+      "id": "xhs-6aabcd87000000001001eeb5",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "稻城亚丁一日游攻略",
+      "author": "暴躁小帅-攻略版",
+      "author_id": "6652c0ab0000000007006634",
+      "url": "https://www.xiaohongshu.com/explore/6aabcd87000000001001eeb5?xsec_token=ABxdmfB6VGytDJtcCWEkRmuBcBWIslCcgJpT9DMHG4rys=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 2955,
+        "collects": 1452,
+        "comments": 123,
+        "shares": 994
+      },
+      "media_type": "note",
+      "text": "稻城亚丁一日游攻略"
+    },
+    {
+      "id": "xhs-687e354f00000000100105c5",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "热乎的P人版7天6夜川西旅游攻略来咯✈",
+      "author": "Ll领队",
+      "author_id": "65a8bf500000000008033371",
+      "url": "https://www.xiaohongshu.com/explore/687e354f00000000100105c5?xsec_token=ABuL46epEdoL7_8sAUmk6Nc5IMR5mKj4Y12JywtkOSBec=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 1727,
+        "collects": 2162,
+        "comments": 53,
+        "shares": 1293
+      },
+      "media_type": "note",
+      "text": "热乎的P人版7天6夜川西旅游攻略来咯✈"
+    },
+    {
+      "id": "xhs-6ac82dd40000000015017aed",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "亚丁最适合高反游客的高性价比一日路线",
+      "author": "小飞小飞",
+      "author_id": "5c24998a0000000007028f45",
+      "url": "https://www.xiaohongshu.com/explore/6ac82dd40000000015017aed?xsec_token=ABzxRj88zGS9OPf5k6b7Wm2RoqfXJ5O2FHeVDx8-xoc74=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 1574,
+        "collects": 2407,
+        "comments": 252,
+        "shares": 961
+      },
+      "media_type": "note",
+      "text": "亚丁最适合高反游客的高性价比一日路线"
+    },
+    {
+      "id": "xhs-6ac4c3a0000000000a01f71f",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "稻城亚丁长线｜5小时往返（牛奶海➕五色海）",
+      "author": "椰子树sayhi",
+      "author_id": "60222d2b0000000001007e2e",
+      "url": "https://www.xiaohongshu.com/explore/6ac4c3a0000000000a01f71f?xsec_token=ABloBFZI-RarBG-Rsw8H5A5UINbjV4uHnoR1wUNwj7wWQ=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 1549,
+        "collects": 1537,
+        "comments": 89,
+        "shares": 864
+      },
+      "media_type": "note",
+      "text": "稻城亚丁长线｜5小时往返（牛奶海➕五色海）"
+    }
+  ]
+}

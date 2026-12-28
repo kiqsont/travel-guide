@@ -41,11 +41,27 @@ travel-guide/
 │   ├── guide.html / guide.css  #   html 骨架与主题
 │   ├── README.md               #   模板占位符契约
 │   └── tas_trip.sample.json    #   TAS 输入示例
+├── example/                    # 一次真实运行产物（云南 21 天，2027.01.04—01.24）
+│   └── 云南-21天/               #   中间 JSON + L3 对照稿 + 最终 md/html/TAS + 运行记录.md
 └── tools/                      # 随仓库携带的外部工具
     ├── Spider_XHS/             #   小红书采集（含 node_modules/crypto-js）
     ├── bilibili/               #   B站采集（bili_cli.py + README）
     └── travel-agent-skill/     #   TAS 网页渲染器（MIT）
 ```
+
+### 示例运行（example/云南-21天）
+
+`example/云南-21天/` 是用本 skill 真实跑出的一条 21 天单人线路（昆明→大理→丽江→香格里拉→梅里/孔雀山→无底湖→稻城亚丁→318→成都）：
+
+| 文件 | 说明 |
+|---|---|
+| `云南-2027元旦后.md` / `.html` | 最终七章攻略（可溯源正文） |
+| `云南-2027元旦后-TAS.html` | TAS 行程版（逐日开销、预约、导航入口） |
+| `运行记录.md` | 实际执行命令、结果、与理想流程的差异（如实记录） |
+| `requirement.json` → `candidates.json` → `valuation.json` → `route_plans.json` / `spots.json` | L1–L2.5 中间产物 |
+| `food_lodging.json`、`weather.json`、`weather_archive_ref.json` | 食宿核价与天气数据 |
+| `景点介绍.md`、`L3/*` | L2.5 景点介绍与 L3 五份对照稿 |
+| `tas_trip.json` | 从最终 md 抽取的 TAS 输入 |
 
 ### 依赖关系（谁用谁）
 

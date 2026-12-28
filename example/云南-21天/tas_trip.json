@@ -1,0 +1,1383 @@
+{
+  "trip": {
+    "name": "云南21天·滇西北到稻城亚丁318",
+    "subtitle": "广州出发·单人公共交通·1月干季",
+    "from_to": "广州 - 昆明 / 成都 - 广州",
+    "days": 21,
+    "budget": 10241,
+    "weather": "-15~19℃ 晴冷干燥",
+    "hero_desc": "-15~19℃ 干季雪山湖泊环线"
+  },
+  "team": [
+    {
+      "name": "我"
+    }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "theme": "广州 → 昆明 · 抵达春城",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 广州住处早餐 肠粉豆浆 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "高铁出发",
+          "desc": "07:30 广州南→昆明南 约7h 二等座 ¥520",
+          "cost": 520,
+          "platform": "12306",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 高铁午餐 餐车+自带 ¥35",
+          "cost": 35,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚇",
+          "title": "地铁到南屏街",
+          "desc": "14:40 地铁1号线 昆明南站→南屏街 ¥5",
+          "cost": 5,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "入住南屏街",
+          "desc": "15:30 入住南屏街 经济酒店 ¥120",
+          "cost": 120,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🚶",
+          "title": "翠湖 citywalk",
+          "desc": "16:30 翠湖—云大 citywalk 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 桥香园过桥米线 人均 ¥25 4.0分",
+          "cost": 25,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "南屏街夜逛",
+          "desc": "20:00 南屏街夜逛 免费 早睡",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "theme": "昆明 → 大理双廊 · 洱海东岸初见",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 饵丝 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "动车到大理",
+          "desc": "08:30 昆明南→大理 2h ¥145",
+          "cost": 145,
+          "platform": "12306",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "拼车到双廊",
+          "desc": "10:40 大理站→双廊 拼车 ¥60 约1.2h",
+          "cost": 60,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 双廊旅人酒家 ¥55 4.4分",
+          "cost": 55,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏞️",
+          "title": "双廊·玉几岛",
+          "desc": "14:00 双廊古镇·玉几岛 免费 2-3h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 云之肴白族菜 ¥75 3.7分",
+          "cost": 75,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿双廊海景房",
+          "desc": "20:00 入住双廊海景客栈 ¥220 携程4.6",
+          "cost": 220,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "theme": "双廊 → 大理古城 · 环海东路",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 早餐 米线 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚗",
+          "title": "环海东路",
+          "desc": "09:30 环海东路 双廊→挖色→小普陀 拼车 ¥40",
+          "cost": 40,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 挖色白族小吃 ¥35",
+          "cost": 35,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏯",
+          "title": "大理古城",
+          "desc": "14:00 大理古城 免费 2-3h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿大理古城",
+          "desc": "16:30 入住大理古城南门客栈 ¥120",
+          "cost": 120,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 小巷人家私房菜 ¥55 4.2分",
+          "cost": 55,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "古城夜逛",
+          "desc": "20:00 古城夜逛 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "theme": "大理西岸骑行 · 才村—龙龛—磻溪S弯—喜洲",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 古城早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "到才村码头",
+          "desc": "08:40 古城→才村 打车 ¥15",
+          "cost": 15,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🚲",
+          "title": "洱海西岸骑行",
+          "desc": "09:00 才村租车 ¥60 骑行龙龛→磻溪S弯 3-4h",
+          "cost": 60,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 喜洲 破酥粑粑+凉鸡米线 ¥35",
+          "cost": 35,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏘️",
+          "title": "喜洲古镇",
+          "desc": "14:00 喜洲古镇 免费 1-2h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "返回古城",
+          "desc": "16:30 喜洲→古城 公交 ¥15",
+          "cost": 15,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 杨府家宴 ¥60 4.1分",
+          "cost": 60,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿大理古城",
+          "desc": "20:00 回古城客栈 ¥120",
+          "cost": 120,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "theme": "大理 → 丽江古城",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "动车到丽江",
+          "desc": "09:30 大理→丽江 1.5h ¥85",
+          "cost": 85,
+          "platform": "12306",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "到古城南门",
+          "desc": "11:20 丽江站→古城南门 ¥10",
+          "cost": 10,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 阿婆情腊排骨火锅 ¥65 4.3分",
+          "cost": 65,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿丽江古城",
+          "desc": "14:00 入住忠义市场旁客栈 ¥130",
+          "cost": 130,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🏮",
+          "title": "丽江古城",
+          "desc": "15:00 丽江古城 免费 2-3h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 忠义市场阿滇饭店 ¥45",
+          "cost": 45,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "古城夜景",
+          "desc": "20:00 狮子山看古城夜景 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "theme": "玉龙雪山 · 冰川公园 + 蓝月谷",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往雪山",
+          "desc": "07:40 古城→玉龙雪山 101路 ¥30",
+          "cost": 30,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏔️",
+          "title": "玉龙雪山",
+          "desc": "08:30 玉龙雪山 进山+环保车+大索道 ¥260",
+          "cost": 260,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 景区简餐/自带 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "返回古城",
+          "desc": "16:30 雪山→古城 专线 ¥30",
+          "cost": 30,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 纳西烤鱼/腊排骨 ¥60",
+          "cost": 60,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿丽江古城",
+          "desc": "20:00 回古城客栈 ¥130",
+          "cost": 130,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "theme": "虎跳峡 + 白水台报团一日游（丽江往返）",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "虎跳峡+白水台一日团",
+          "desc": "07:30 集合 虎跳峡+白水台一日团 ¥320",
+          "cost": 320,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 沿线简餐 ¥35",
+          "cost": 35,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏞️",
+          "title": "白水台",
+          "desc": "14:30 白水台钙华梯田 含团费 1.5h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "19:00 回丽江晚餐 ¥55",
+          "cost": 55,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿丽江古城",
+          "desc": "20:30 回古城客栈 ¥130",
+          "cost": 130,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "theme": "丽江 → 香格里拉 · 独克宗古城",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "动车进香格里拉",
+          "desc": "09:30 丽江→香格里拉 1h20 ¥65",
+          "cost": 65,
+          "platform": "12306",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "到独克宗",
+          "desc": "11:00 车站→独克宗 打车 ¥20",
+          "cost": 20,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 阿珂顿巴藏餐 ¥80 4.8分",
+          "cost": 80,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "14:00 入住独克宗供氧民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🏯",
+          "title": "独克宗古城",
+          "desc": "15:30 独克宗古城+龟山大转经筒 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 静静的嘛呢石藏餐 ¥80 4.6分",
+          "cost": 80,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "月光广场夜景",
+          "desc": "20:00 月光广场夜景 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "theme": "松赞林寺半日 · 适应海拔",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "公交到松赞林寺",
+          "desc": "08:30 3路公交→松赞林寺 ¥2",
+          "cost": 2,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🛕",
+          "title": "松赞林寺",
+          "desc": "09:00 松赞林寺 门票+观光车 ¥90 2-3h",
+          "cost": 90,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 马斌牦牛肉饭店 ¥65 4.7分",
+          "cost": 65,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌊",
+          "title": "拉姆央措湖",
+          "desc": "14:30 拉姆央措湖环湖 免费 1h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 通达清真火锅园 ¥75 4.7分",
+          "cost": 75,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "20:00 回独克宗民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "theme": "巴拉格宗一日游",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往巴拉格宗",
+          "desc": "08:00 独克宗→巴拉格宗 拼车往返 ¥80",
+          "cost": 80,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "⛰️",
+          "title": "巴拉格宗",
+          "desc": "09:30 巴拉格宗 门票+观光车 ¥170 4-5h",
+          "cost": 170,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 景区简餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🖼️",
+          "title": "唐卡体验",
+          "desc": "16:00 独克宗博物馆/唐卡体验 ¥30",
+          "cost": 30,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 立星藏餐火锅 ¥70",
+          "cost": 70,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "20:00 回独克宗民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "theme": "纳帕海公交环海 · 松赞林外围",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "📷",
+          "title": "松赞林外围",
+          "desc": "09:30 松赞林外围小街子倒影 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 市区牦牛肉面 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "纳帕海12路环海",
+          "desc": "13:30 红太阳广场乘12路环纳帕海 ¥4",
+          "cost": 4,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 市区藏餐 ¥60",
+          "cost": 60,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "20:00 回独克宗民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "theme": "独克宗 → 飞来寺 · 梅里日落",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往飞来寺",
+          "desc": "08:00 香格里拉→飞来寺 拼车 ¥100 4h",
+          "cost": 100,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 奔子栏简餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿飞来寺",
+          "desc": "14:00 入住飞来寺观景民宿 ¥260",
+          "cost": 260,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🏔️",
+          "title": "飞来寺观景台",
+          "desc": "17:30 飞来寺观景台 门票 ¥40 看梅里日落",
+          "cost": 40,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 牦牛肉火锅 ¥75",
+          "cost": 75,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "看星空",
+          "desc": "20:30 观景露台看星空 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "theme": "梅里日照金山 · 德钦休整",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌄",
+          "title": "梅里日照金山",
+          "desc": "07:30 飞来寺看梅里日照金山 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 德钦县城午餐 ¥45",
+          "cost": 45,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🎒",
+          "title": "德钦补给休整",
+          "desc": "14:00 德钦县城补给/约次日包车 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 德钦县城牦牛肉 ¥65",
+          "cost": 65,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿德钦",
+          "desc": "20:00 入住德钦县城客栈 ¥220",
+          "cost": 220,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "theme": "孔雀山徒步一日游（德钦往返）",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往孔雀山",
+          "desc": "07:30 德钦→孔雀山 包车/拼车往返 ¥180",
+          "cost": 180,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🥾",
+          "title": "孔雀山小环线徒步",
+          "desc": "09:30 孔雀山小环线徒步 5-6km 4-5h 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 自备路餐 ¥30",
+          "cost": 30,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🥾",
+          "title": "下撤返德钦",
+          "desc": "15:30 下撤返德钦 含包车",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 德钦县城晚餐 ¥60",
+          "cost": 60,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿德钦",
+          "desc": "20:00 回德钦客栈 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "theme": "德钦 → 独克宗 · 返程休整",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "08:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "返回香格里拉",
+          "desc": "08:30 德钦→香格里拉 拼车 ¥100 4h",
+          "cost": 100,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 奔子栏午餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "14:30 入住独克宗民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🚶",
+          "title": "独克宗慢逛",
+          "desc": "16:00 独克宗慢逛/补给 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 独克宗藏餐 ¥70",
+          "cost": 70,
+          "platform": "大众点评",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "theme": "无底湖一日往返",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往无底湖",
+          "desc": "08:00 独克宗→无底湖 直通车 ¥110 2.5h",
+          "cost": 110,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏞️",
+          "title": "无底湖环湖",
+          "desc": "10:30 无底湖环湖轻徒步 3-5km 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 自备路餐 ¥30",
+          "cost": 30,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🍵",
+          "title": "帐篷茶馆",
+          "desc": "14:00 湖边帐篷茶馆酥油茶 ¥20",
+          "cost": 20,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 独克宗藏餐 ¥65",
+          "cost": 65,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿独克宗",
+          "desc": "20:00 回独克宗民宿 ¥180",
+          "cost": 180,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "theme": "独克宗 → 稻城亚丁（香格里拉镇）",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "前往稻城亚丁",
+          "desc": "08:00 香格里拉→香格里拉镇 拼车 ¥350 6-7h",
+          "cost": 350,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 乡城/桑堆简餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿香格里拉镇",
+          "desc": "15:30 入住香格里拉镇供氧民宿 ¥160",
+          "cost": 160,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🎒",
+          "title": "镇上休整",
+          "desc": "17:00 香格里拉镇休整/采购路餐 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 镇上牦牛肉火锅 ¥75",
+          "cost": 75,
+          "platform": "大众点评",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "theme": "稻城亚丁一日 · 短线 + 中线",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "到亚丁游客中心",
+          "desc": "08:00 镇上→游客中心 摆渡 ¥10",
+          "cost": 10,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏔️",
+          "title": "稻城亚丁一日",
+          "desc": "08:30 稻城亚丁 门票+观光车+电瓶车 ¥320",
+          "cost": 320,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:30 景区简餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌄",
+          "title": "冲古草甸",
+          "desc": "15:00 冲古草甸/仙乃日观景台 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 镇上藏餐 ¥70",
+          "cost": 70,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿香格里拉镇",
+          "desc": "20:00 回镇上民宿 ¥160",
+          "cost": 160,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "theme": "稻城 → 理塘 → 新都桥（318 线）",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:00 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "拼车到稻城",
+          "desc": "07:30 香格里拉镇→稻城 拼车 ¥50",
+          "cost": 50,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "318拼车到新都桥",
+          "desc": "09:00 稻城→理塘→新都桥 拼车 ¥260 8-9h",
+          "cost": 260,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 理塘午餐 ¥45",
+          "cost": 45,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🛣️",
+          "title": "318线观景",
+          "desc": "14:00 318线沿途观景 海子山/毛垭草原/天路十八弯 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "18:30 新都桥晚餐 ¥60",
+          "cost": 60,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿新都桥",
+          "desc": "20:00 入住新都桥客栈 ¥140",
+          "cost": 140,
+          "platform": "携程",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "theme": "新都桥 → 康定 → 泸定 → 成都",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "07:30 早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "翻折多山到康定",
+          "desc": "08:00 新都桥→康定 拼车 ¥60 2-3h",
+          "cost": 60,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🚌",
+          "title": "到泸定",
+          "desc": "10:30 康定→泸定 ¥30",
+          "cost": 30,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 泸定豆花饭 ¥35",
+          "cost": 35,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "到成都",
+          "desc": "13:30 泸定→成都 大巴/高铁 ¥70",
+          "cost": 70,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🏨",
+          "title": "宿成都",
+          "desc": "16:00 入住成都春熙路 ¥150",
+          "cost": 150,
+          "platform": "携程",
+          "status": "pending"
+        },
+        {
+          "icon": "🏮",
+          "title": "宽窄巷子",
+          "desc": "17:00 宽窄巷子/锦里 免费 1.5h",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "19:00 成都火锅 ¥90",
+          "cost": 90,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🌙",
+          "title": "春熙路夜景",
+          "desc": "21:00 春熙路夜景 免费",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "theme": "成都 → 广州 · 返程",
+      "items": [
+        {
+          "icon": "🍳",
+          "title": "早餐",
+          "desc": "06:30 成都早餐 ¥15",
+          "cost": 15,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "成都→广州返程",
+          "desc": "07:30 成都东→广州南 约7.5h ¥620",
+          "cost": 620,
+          "platform": "12306",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "午餐",
+          "desc": "12:00 高铁午餐 ¥40",
+          "cost": 40,
+          "platform": "大众点评",
+          "status": "pending"
+        },
+        {
+          "icon": "🚄",
+          "title": "抵达广州",
+          "desc": "15:00 抵达广州南 地铁回家",
+          "cost": 0,
+          "platform": "高德",
+          "status": "pending"
+        },
+        {
+          "icon": "🍚",
+          "title": "晚餐",
+          "desc": "19:00 广州晚餐 ¥30",
+          "cost": 30,
+          "platform": "大众点评",
+          "status": "pending"
+        }
+      ]
+    }
+  ],
+  "foods": [
+    {
+      "name": "过桥米线",
+      "shop": "上坐过桥米线(万象城店)",
+      "price": "45元",
+      "keyword": "昆明过桥米线"
+    },
+    {
+      "name": "酸辣鱼",
+      "shop": "双廊旅人酒家",
+      "price": "55元",
+      "keyword": "双廊白族菜"
+    },
+    {
+      "name": "腊排骨火锅",
+      "shop": "阿婆情腊排骨火锅(古城旗舰店)",
+      "price": "65元",
+      "keyword": "丽江腊排骨"
+    },
+    {
+      "name": "藏餐牦牛肉",
+      "shop": "阿珂顿巴餐厅",
+      "price": "80元",
+      "keyword": "香格里拉藏餐"
+    },
+    {
+      "name": "牦牛肉火锅",
+      "shop": "马斌高原牦牛肉饭店",
+      "price": "65元",
+      "keyword": "香格里拉牦牛肉"
+    }
+  ],
+  "budget": [
+    {
+      "label": "交通",
+      "cost": 3066
+    },
+    {
+      "label": "住宿",
+      "cost": 3320
+    },
+    {
+      "label": "门票",
+      "cost": 1290
+    },
+    {
+      "label": "餐饮",
+      "cost": 2565
+    },
+    {
+      "label": "其他",
+      "cost": 0
+    }
+  ],
+  "tips": [
+    "玉龙雪山大索道 T-1 20:00 准点抢",
+    "孔雀山/无底湖上午进山，午后起风",
+    "香格里拉头两晚别洗澡别跑跳",
+    "冬季亚丁长线封闭，只走短线+中线",
+    "高海拔住供氧/地暖民宿"
+  ],
+  "checklist": [
+    "羽绒服/冲锋衣三合一",
+    "冰爪+雪套+防滑鞋",
+    "SPF50 防晒+墨镜+唇膏",
+    "保温杯+葡萄糖+氧气瓶",
+    "牛肉干/巧克力路餐",
+    "充电宝+暖宝宝",
+    "离线地图+现金300",
+    "身份证+常用药"
+  ]
+}

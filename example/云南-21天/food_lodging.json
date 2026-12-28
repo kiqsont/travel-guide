@@ -1,0 +1,2184 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-18T00:40:00+08:00",
+ "goal": "第三章住宿/美食：每条须有数字评分（平台）+ 链接；≥2 源且人均差 ≤30% 才算达标",
+ "items": [
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "",
+   "name": "老字号腊排骨润钢火锅店",
+   "price_low": 45.0,
+   "price_high": 60.0,
+   "rating": {
+    "大众点评": 4.2
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b24599099s0"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 8.4/10、2692条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "",
+   "name": "阿婆情腊排骨火锅(古城旗舰店)",
+   "price_low": 55.0,
+   "price_high": 70.0,
+   "rating": {
+    "大众点评": 4.3
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/67613506"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "丽江火锅热门榜第2"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "",
+   "name": "阿婆情腊排骨火锅(玉水坊店)",
+   "price_low": 55.0,
+   "price_high": 70.0,
+   "rating": {
+    "大众点评": 4.2
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/880597339"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": []
+  },
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "",
+   "name": "阿婆腊排骨火锅(金虹路)",
+   "price_low": 30.0,
+   "price_high": 45.0,
+   "rating": {},
+   "urls": {
+    "美团": "https://m.dianping.com/discovery/663089397"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "美团套餐：5人折后人均约34"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "",
+   "name": "阿木和腊排骨火锅店",
+   "price_low": 40.0,
+   "price_high": 55.0,
+   "rating": {
+    "大众点评": 3.6
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b22414933"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 7.2/10、469条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "双廊",
+   "area": "",
+   "name": "云之肴白族菜(双廊店)",
+   "price_low": 65.0,
+   "price_high": 85.0,
+   "rating": {
+    "大众点评": 3.7
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/1754352677"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "6359到店"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "双廊",
+   "area": "",
+   "name": "双廊旅人酒家",
+   "price_low": 45.0,
+   "price_high": 60.0,
+   "rating": {
+    "大众点评": 4.4
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/G8mlmydsKO38KvB6"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "1188条、白族特色2-3人餐98元"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "双廊",
+   "area": "",
+   "name": "双廊白族私房菜·海景餐厅",
+   "price_low": 65.0,
+   "price_high": 80.0,
+   "rating": {},
+   "urls": {
+    "大众点评": "https://www.dianping.com/review/1125975209"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "仅有单条点评，无店铺总分"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "大理",
+   "area": "",
+   "name": "小巷人家私房菜",
+   "price_low": 45.0,
+   "price_high": 60.0,
+   "rating": {
+    "大众点评": 4.2
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b8017800"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 口味8.4/10、1357条点评"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "大理",
+   "area": "",
+   "name": "杨府家宴",
+   "price_low": 50.0,
+   "price_high": 70.0,
+   "rating": {
+    "大众点评": 4.1
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b18050051"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 8.1/10、1901条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "大理",
+   "area": "",
+   "name": "源味大理",
+   "price_low": 45.0,
+   "price_high": 65.0,
+   "rating": {
+    "大众点评": 3.7
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b73619454"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 7.3/10、269条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "昆明",
+   "area": "",
+   "name": "上坐过桥米线(万象城店)",
+   "price_low": 40.0,
+   "price_high": 50.0,
+   "rating": {
+    "大众点评": 4.4
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/1001095651"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "岔街小吃快餐第1"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "昆明",
+   "area": "",
+   "name": "十彩过桥米线",
+   "price_low": 35.0,
+   "price_high": 45.0,
+   "rating": {
+    "大众点评": 3.6
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b113185623"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 7.2/10"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "昆明",
+   "area": "",
+   "name": "桥香园(世纪城店)",
+   "price_low": 18.0,
+   "price_high": 28.0,
+   "rating": {
+    "大众点评": 4.0
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/kunming/ch10/r337y50"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 7.9/10"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "昆明",
+   "area": "",
+   "name": "老滇过桥米线(昆明站)",
+   "price_low": 25.0,
+   "price_high": 40.0,
+   "rating": {
+    "大众点评": 3.7
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/kunming/ch10/r337y50"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 7.4/10、676条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "昆明",
+   "area": "",
+   "name": "青和小锅米线(长水机场B2)",
+   "price_low": 15.0,
+   "price_high": 25.0,
+   "rating": {
+    "大众点评": 4.2
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/kunming/ch10/r337y50"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 8.3/10、219条"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "江川",
+   "area": "",
+   "name": "仙湖村鱼庄·蒸汽石锅鱼总店",
+   "price_low": 45.0,
+   "price_high": 60.0,
+   "rating": {
+    "大众点评": 4.7
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/1923513887"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "江川火锅榜第4"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "江川",
+   "area": "",
+   "name": "江川农家大院",
+   "price_low": 65.0,
+   "price_high": 80.0,
+   "rating": {
+    "大众点评": 4.3
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/k6AluAqqAGi2twXH"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "江川农家菜第1、8481到店"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "江川",
+   "area": "",
+   "name": "江川李记铜锅鱼(一分店)",
+   "price_low": 30.0,
+   "price_high": 45.0,
+   "rating": {},
+   "urls": {
+    "大众点评": "https://www.dianping.com/search/branch/1838/10_66348721"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "人均37，4-5人套餐168"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "泸沽湖",
+   "area": "",
+   "name": "品味泸沽湖·蒸汽石锅鱼(大落水店)",
+   "price_low": 65.0,
+   "price_high": 80.0,
+   "rating": {
+    "大众点评": 4.0
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/1207756682"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "泸沽湖菌菇火锅榜第4"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "泸沽湖",
+   "area": "",
+   "name": "泉水石锅鱼府",
+   "price_low": 60.0,
+   "price_high": 75.0,
+   "rating": {},
+   "urls": {
+    "大众点评": "https://www.dianping.com/review/466963438"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "多条点评人均65-75，无店铺总分"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "泸沽湖",
+   "area": "",
+   "name": "袍哥人家",
+   "price_low": 50.0,
+   "price_high": 60.0,
+   "rating": {},
+   "urls": {
+    "大众点评": "https://www.dianping.com/review/410716171"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "单条点评人均55"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "香格里拉",
+   "area": "",
+   "name": "立星特色藏餐火锅·烧烤",
+   "price_low": 55.0,
+   "price_high": 75.0,
+   "rating": {},
+   "urls": {
+    "大众点评": "https://www.dianping.com/review/192241621"
+   },
+   "sources": [],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "none",
+   "blocked": null,
+   "evidence": [
+    "点评人均65，无店铺总分"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "香格里拉",
+   "area": "",
+   "name": "通达清真火锅园(香格里拉店)",
+   "price_low": 70.0,
+   "price_high": 85.0,
+   "rating": {
+    "大众点评": 4.7
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/an/ranklist/musteat2023/page/index?cityid=281&ranktype=3"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "121人推荐牦牛全席火锅"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "香格里拉",
+   "area": "",
+   "name": "阿珂顿巴餐厅",
+   "price_low": 75.0,
+   "price_high": 90.0,
+   "rating": {
+    "大众点评": 4.8
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/an/ranklist/musteat2023/page/index?cityid=281&ranktype=3"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2026必吃榜、180人推荐牦牛肉火锅"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "香格里拉",
+   "area": "",
+   "name": "静静的嘛呢石藏餐",
+   "price_low": 75.0,
+   "price_high": 90.0,
+   "rating": {
+    "大众点评": 4.6
+   },
+   "urls": {
+    "大众点评": "https://www.dianping.com/brands/b6038526"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "原始 9.1/10、2218条，古城排名第一"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "香格里拉",
+   "area": "",
+   "name": "马斌高原牦牛肉饭店",
+   "price_low": 60.0,
+   "price_high": 75.0,
+   "rating": {
+    "大众点评": 4.7
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/an/ranklist/musteat2023/page/index?cityid=281&ranktype=3"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "牧民直供牦牛肉"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "S.erenely·海棠湾(束河古镇)",
+   "price_low": 138.0,
+   "price_high": 350.0,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=131546434"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "972评、观景台直面雪山"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "丽江古陌庭院客栈(束河古镇店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.7
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "4星级高档型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "丽江沐燃塬客栈(束河古镇店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.7
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "经济型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "丽江蓝石客栈(束河古镇店)",
+   "price_low": 49.0,
+   "price_high": 150.0,
+   "rating": {
+    "美团": 4.7
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "经济型、龙泉路街尾村68号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "丽江随缘客栈(束河古镇店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.4
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "距束河古镇229米"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "阅山·Hillside Reverie(束河古镇)",
+   "price_low": 183.0,
+   "price_high": 400.0,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=131546434"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "575评、楼顶看玉龙"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "束河",
+   "name": "随缘·心宿(束河古镇店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/hotel/135381.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "52评、老板接送"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "三色云河(大理双廊洱海·雪店)",
+   "price_low": 394.0,
+   "price_high": 600.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=2606544"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "3254评"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "三色云河(大理双廊洱海店)",
+   "price_low": 298.0,
+   "price_high": 520.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=2606544"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "3086评、亲水客房"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "丽思漫·芙罗拉海景民宿(双廊店)",
+   "price_low": 287.0,
+   "price_high": 500.0,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=2606544"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2168评、露台日出日落"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "大理双廊暖暖全海景客栈",
+   "price_low": 200.0,
+   "price_high": 400.0,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotel/dali36/zone1083type0"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "770评"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "大理双廊海村海景客栈",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/international/map/3637923.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "150评、玉几桥边上、起价未标"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "才村",
+   "name": "大理才村云舒海景客栈",
+   "price_low": 71.0,
+   "price_high": 180.0,
+   "rating": {
+    "携程": 4.5
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=109469561"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "186评、老板娘热情"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "才村",
+   "name": "大理才村桐桐民宿",
+   "price_low": 122.0,
+   "price_high": 240.0,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=109469561"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "65评、近才村码头"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "才村",
+   "name": "大理才村竹隐客栈",
+   "price_low": 45.0,
+   "price_high": 120.0,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=109469561"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "32评、禅意院子"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "才村",
+   "name": "大理才村隐居小院(洱海生态廊道才村码头店)",
+   "price_low": 137.0,
+   "price_high": 260.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=109469561"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "115评、离洱海边近"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "才村",
+   "name": "颜图海景客栈(洱海才村店)",
+   "price_low": 180.0,
+   "price_high": 300.0,
+   "rating": {
+    "携程": 4.6
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/pic/5798183.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "86评、二三楼楼顶观景平台"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "天景云野度假酒店(飞来寺店)",
+   "price_low": 339.0,
+   "price_high": 550.0,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "554评、离观景台近"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "德钦小愉驿栈(飞来寺景区店)",
+   "price_low": 240.0,
+   "price_high": 450.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "535评、地暖"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "德钦飞来寺相约梅里民宿",
+   "price_low": 357.0,
+   "price_high": 600.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "864评、天台看日照金山"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "明珠拉卡雪山观景酒店(飞来寺店)",
+   "price_low": 60.0,
+   "price_high": 200.0,
+   "rating": {
+    "携程": 4.6
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2373评、自有观景平台、迪庆经济型No.1"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "泊旅梅里古树青年民宿(飞来寺店)",
+   "price_low": 52.0,
+   "price_high": 180.0,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "428评、床位档"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "德钦",
+   "area": "飞来寺",
+   "name": "飞来寺竹外云·梅里山居",
+   "price_low": 313.0,
+   "price_high": 500.0,
+   "rating": {
+    "携程": 4.6
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=1952119"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "593评"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "7天连锁酒店(昆明董家湾店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.3
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/hotels/65159339.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "1780评、近地铁拓东体育馆"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "Hoo Cloud·云和雅居智慧酒店(昆明火车站店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.7
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "距环城南路站443米"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "如家酒店·neo(昆明南屏步行街东风广场地铁站店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.8
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "距东风广场站122米"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "昆明S酒店(老街南屏步行街店)",
+   "price_low": 258.0,
+   "price_high": 400.0,
+   "rating": {
+    "同程": 4.9
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=373"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "近地铁、影音房"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "昆明森悦精选影音酒店",
+   "price_low": 88.0,
+   "price_high": 200.0,
+   "rating": {
+    "同程": 4.7
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=373"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "经济档"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "昆明",
+   "area": "市区",
+   "name": "昆明航运商务酒店(珥季路地铁站店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.7
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "距珥季路站254米"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "江川",
+   "area": "阳光海岸",
+   "name": "抚仙湖如到家民宿(阳光海岸店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/hotels/92285813.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "18评、距阳光海岸600米、全屋暖气"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "江川",
+   "area": "阳光海岸",
+   "name": "抚仙湖居湖伊宿(阳光海岸店)",
+   "price_low": 180.0,
+   "price_high": 350.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=31859038"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "11评、仙湖岛43幢"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "江川",
+   "area": "阳光海岸",
+   "name": "抚仙湖阳光假日酒店(阳光海岸店)",
+   "price_low": 84.0,
+   "price_high": 180.0,
+   "rating": {
+    "携程": 4.0
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=31859038"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "12评、最经济档"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "江川",
+   "area": "阳光海岸",
+   "name": "栖海畔酒店(抚仙湖阳光海岸店)",
+   "price_low": 131.0,
+   "price_high": 260.0,
+   "rating": {
+    "携程": 4.5
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=31859038"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "29评、全屋暖气"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "江川",
+   "area": "阳光海岸",
+   "name": "玉溪望湖酒楼(抚仙湖阳光海岸店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.7,
+    "携程": 3.9
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/",
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=31859038"
+   },
+   "sources": [
+    "携程",
+    "美团"
+   ],
+   "rating_gap": 0.8,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "rating_conflict",
+   "blocked": null,
+   "evidence": [
+    "4条点评，评分样本小",
+    "小马沟A2-11号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "M·S母系缘智能酒店(大洛水码头店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.4
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2星经济型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "晏坐湖景民宿(大落水村店)",
+   "price_low": 375.0,
+   "price_high": 600.0,
+   "rating": {
+    "美团": 4.7,
+    "同程": 4.9
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/",
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程",
+    "美团"
+   ],
+   "rating_gap": 0.2,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "qualified",
+   "blocked": null,
+   "evidence": [
+    "3星舒适型",
+    "舒适型、接站免费"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "栖海听风客栈(大落水村店)",
+   "price_low": 225.0,
+   "price_high": 450.0,
+   "rating": {
+    "同程": 4.7
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "猪槽船码头湖畔"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "次第花开客栈(泸沽湖大落水店)",
+   "price_low": 128.0,
+   "price_high": 300.0,
+   "rating": {
+    "同程": 4.8
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "舒适型、大洛水村14号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "泸沽湖云水山庄(大落水村店)",
+   "price_low": 178.0,
+   "price_high": 400.0,
+   "rating": {
+    "同程": 4.9
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "高档型、湖滨路32号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "泸沽湖悦享·湖舍民宿(大落水村店)",
+   "price_low": 330.0,
+   "price_high": 560.0,
+   "rating": {
+    "同程": 4.9
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "高档型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "泸沽湖",
+   "area": "大落水",
+   "name": "萃湖湾民宿(大落水码头店)",
+   "price_low": 87.0,
+   "price_high": 200.0,
+   "rating": {
+    "同程": 4.6
+   },
+   "urls": {
+    "同程": "https://m.ly.com/hotel/hotellist?city=374"
+   },
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "最经济档"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "Z酒店(香格里拉独克宗古城店)",
+   "price_low": 299.0,
+   "price_high": 600.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "6602评、弥散供氧、全屋地暖"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "云上花开F·Cloud旅居(独克宗古城店)",
+   "price_low": 93.0,
+   "price_high": 250.0,
+   "rating": {
+    "携程": 4.5
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2743评、最经济档"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "岚屿·设计师供氧民宿(独克宗古城店)",
+   "price_low": 323.0,
+   "price_high": 600.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "3825评、精品民宿榜15"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "香格里拉云边观景民宿(独克宗)",
+   "price_low": 175.0,
+   "price_high": 400.0,
+   "rating": {
+    "携程": 4.8
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2399评、楼顶天台"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "香格里拉同福供氧民宿(独克宗古城店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 5.0
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "5.0满分、经济型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "香格里拉岩庐富氧别院(独克宗古城店)",
+   "price_low": 164.0,
+   "price_high": 400.0,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2309评、藏式老宅地暖供氧"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "香格里拉忆南供氧民宿(独克宗古城店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.9
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "经济型、东廊61号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "香格里拉鹿鸣御野供氧民宿(独克宗古城店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "美团": 4.9
+   },
+   "urls": {
+    "美团": "https://awp.meituan.com/"
+   },
+   "sources": [
+    "美团"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "舒适型、觉廊路154号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "香格里拉",
+   "area": "独克宗",
+   "name": "鹿鸣云居·富氧轻奢度假美宿(独克宗)",
+   "price_low": 316.0,
+   "price_high": 600.0,
+   "rating": {
+    "携程": 4.9
+   },
+   "urls": {
+    "携程": "https://m.ctrip.com/webapp/hotels/detail?hotelid=119990807"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-12",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "2452评、超大庭院"
+   ]
+  },
+  {
+   "kind": "food",
+   "city": "丽江",
+   "area": "忠义市场",
+   "name": "阿滇饭店",
+   "price_low": 60.0,
+   "price_high": 64.0,
+   "rating": {
+    "大众点评": 3.7
+   },
+   "urls": {
+    "大众点评": "https://m.dianping.com/shop/9654569"
+   },
+   "sources": [
+    "大众点评"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "4461 评；腾讯地图 4.4 / 人均 63；牛肝菌盖饭 ¥60（1431 人推荐）；薄荷炸排骨拼纳西烤肉 ¥50；水性杨花 ¥20；营业 10:00—22:00",
+    "长水路忠义市场夜市一条街 199 号（忠义市场南门进步行 2 分钟）；饭点需大众点评线上取号"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "忠义市场/古城南门",
+   "name": "七号花庭客栈(忠义市场店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {},
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "55 评；距忠义市场<100 米、木府约 160 米；片区淡季 ¥90—130",
+    "https://ctrip.city8.com/hotels/31463983"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "忠义市场/古城南门",
+   "name": "云谷·精品客栈(丽江古城店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "携程": 4.7
+   },
+   "urls": {},
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "138 评；距忠义市场步行 2 分钟、木府约 330 米；片区淡季 ¥90—130",
+    "https://ctrip.city8.com/hotels/1007380"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "忠义市场/古城南门",
+   "name": "拾安·栖宿(丽江古城南门店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "腾讯地图": 4.8
+   },
+   "urls": {},
+   "sources": [
+    "腾讯地图"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "昭庆村 50 号，距忠义市场 129 米；片区淡季 ¥90—130"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "忠义市场/古城南门",
+   "name": "月隐·大研艺术酒店(长水路分店)",
+   "price_low": null,
+   "price_high": null,
+   "rating": {
+    "腾讯地图": 4.8
+   },
+   "urls": {},
+   "sources": [
+    "腾讯地图"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "光义街忠义巷 67 号，近木府、距忠义市场约 66 米；片区淡季 ¥90—130"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "白沙古镇",
+   "name": "白沙古镇·云舍客栈",
+   "price_low": 154.0,
+   "price_high": null,
+   "rating": {
+    "同程": 4.9
+   },
+   "urls": {},
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "三元村一组 39 号；纳西木质院落+雪山观景台；腾讯地图 4.7"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "白沙古镇",
+   "name": "云中·白沙书局客栈(白沙古镇店)",
+   "price_low": 153.0,
+   "price_high": null,
+   "rating": {
+    "同程": 4.8
+   },
+   "urls": {},
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "三元一组 9 号；有推窗/阳台直面雪山房型"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "白沙古镇",
+   "name": "玉龙安慧主题客栈(白沙古镇店)",
+   "price_low": 150.0,
+   "price_high": null,
+   "rating": {
+    "同程": 4.8
+   },
+   "urls": {},
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "三元村二组 52 号；庭院茶室；腾讯地图 4.8"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "白沙古镇",
+   "name": "路之遥客栈(白沙古镇店)",
+   "price_low": 156.0,
+   "price_high": null,
+   "rating": {
+    "同程": 4.7
+   },
+   "urls": {},
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "三元村一组 26 号；经济型；腾讯地图 4.6"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "丽江",
+   "area": "白沙古镇",
+   "name": "玉龙白沙小巷大院客栈",
+   "price_low": 127.0,
+   "price_high": null,
+   "rating": {
+    "同程": 4.6
+   },
+   "urls": {},
+   "sources": [
+    "同程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-17",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "三元村二组 21 号；最省；腾讯地图 4.2"
+   ]
+  },
+  {
+   "kind": "lodging",
+   "city": "大理",
+   "area": "双廊",
+   "name": "大理双廊君蘭·汤宿海景客栈",
+   "price_low": 169.0,
+   "price_high": 480.0,
+   "rating": {
+    "携程": 4.6
+   },
+   "urls": {
+    "携程": "https://hotels.ctrip.com/hotels/1760756.html"
+   },
+   "sources": [
+    "携程"
+   ],
+   "rating_gap": 0.0,
+   "consistent": true,
+   "verified_at": "2026-12-18",
+   "status": "single",
+   "blocked": null,
+   "evidence": [
+    "451 评；美团 4.8；携程 12-18 查起价 ¥169；露台/汤泉海景房约 ¥300—480；长育村 36 号环海路边，每间带独立观景阳台，一线海景；距双廊古镇约 2.5—3 km、打车约 ¥10；含早（米线）；全屋暖气"
+   ]
+  }
+ ],
+ "summary": {
+  "total": 88,
+  "qualified": 1,
+  "inconsistent": 0,
+  "rating_conflict": 1,
+  "single_source": 80,
+  "no_rating": 6,
+  "stale": 0,
+  "blocked": 0
+ }
+}

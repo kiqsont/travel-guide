@@ -1,0 +1,113 @@
+[
+  {
+    "city": "昆明",
+    "area": "市区",
+    "shop": "桥香园(世纪城店)",
+    "dishes": [
+      "过桥米线"
+    ],
+    "price_per_person": "¥18-28",
+    "verdict": "可以一试",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://www.dianping.com/kunming/ch10/r337y50",
+      "likes": 0
+    },
+    "quote": "评分 4.0（大众点评，单源）",
+    "risk": "饭点需排队"
+  },
+  {
+    "city": "大理",
+    "area": "双廊",
+    "shop": "双廊旅人酒家",
+    "dishes": [
+      "酸辣鱼",
+      "白族三拼"
+    ],
+    "price_per_person": "¥45-60",
+    "verdict": "强烈推荐",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://m.dianping.com/shop/G8mlmydsKO38KvB6",
+      "likes": 0
+    },
+    "quote": "评分 4.4（大众点评，单源）",
+    "risk": "饭点 15 分钟"
+  },
+  {
+    "city": "大理",
+    "area": "古城",
+    "shop": "小巷人家私房菜",
+    "dishes": [
+      "酸辣鱼",
+      "水性杨花"
+    ],
+    "price_per_person": "¥45-60",
+    "verdict": "强烈推荐",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://www.dianping.com/brands/b8017800",
+      "likes": 0
+    },
+    "quote": "评分 4.2（大众点评，单源）",
+    "risk": "饭点排队"
+  },
+  {
+    "city": "丽江",
+    "area": "古城",
+    "shop": "阿婆情腊排骨火锅(古城旗舰店)",
+    "dishes": [
+      "腊排骨火锅"
+    ],
+    "price_per_person": "¥55-70",
+    "verdict": "强烈推荐",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://m.dianping.com/shop/67613506",
+      "likes": 0
+    },
+    "quote": "评分 4.3（大众点评，单源）",
+    "risk": "饭点 20-30 分钟"
+  },
+  {
+    "city": "香格里拉",
+    "area": "独克宗",
+    "shop": "阿珂顿巴餐厅",
+    "dishes": [
+      "牦牛肉",
+      "酥油茶"
+    ],
+    "price_per_person": "¥75-90",
+    "verdict": "强烈推荐",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://m.dianping.com/an/ranklist/musteat2023/page/index?cityid=281&ranktype=3",
+      "likes": 0
+    },
+    "quote": "评分 4.8（大众点评，单源）",
+    "risk": "饭点排队"
+  },
+  {
+    "city": "香格里拉",
+    "area": "市区",
+    "shop": "马斌高原牦牛肉饭店",
+    "dishes": [
+      "牦牛肉"
+    ],
+    "price_per_person": "¥60-75",
+    "verdict": "强烈推荐",
+    "source": {
+      "title": "食宿核查（大众点评）",
+      "author": "平台",
+      "url": "https://m.dianping.com/an/ranklist/musteat2023/page/index?cityid=281&ranktype=3",
+      "likes": 0
+    },
+    "quote": "评分 4.7（大众点评，单源）",
+    "risk": "少排队"
+  }
+]

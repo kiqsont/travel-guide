@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28 23:04:41",
+  "requirement": {
+    "destination": "云南（滇西北+稻城亚丁+318川藏线至成都）",
+    "destination_keywords": [
+      "昆明",
+      "大理",
+      "双廊",
+      "大理古城",
+      "洱海",
+      "丽江",
+      "玉龙雪山",
+      "虎跳峡",
+      "白水台",
+      "香格里拉",
+      "独克宗",
+      "松赞林寺",
+      "巴拉格宗",
+      "纳帕海",
+      "飞来寺",
+      "梅里雪山",
+      "德钦",
+      "孔雀山",
+      "无底湖",
+      "稻城亚丁",
+      "318国道",
+      "成都"
+    ],
+    "days": 21,
+    "date_range": "2027-01-04 ~ 2027-01-24",
+    "month": 1,
+    "travel_style": "独自",
+    "travel_type": "公共交通+局部一日游报团",
+    "departure": "广州",
+    "budget": "中等偏省（单人）",
+    "scope": "province",
+    "must_visit": [
+      "昆明",
+      "大理双廊",
+      "大理古城",
+      "洱海西岸骑行",
+      "丽江古城",
+      "玉龙雪山",
+      "虎跳峡",
+      "白水台",
+      "香格里拉独克宗",
+      "松赞林寺",
+      "巴拉格宗",
+      "纳帕海公交环海",
+      "飞来寺",
+      "梅里雪山",
+      "德钦",
+      "孔雀山徒步",
+      "无底湖",
+      "稻城亚丁",
+      "318线",
+      "成都"
+    ],
+    "route_fixed": "昆明→大理双廊→大理古城→大理西岸骑行→丽江古城→玉龙雪山→虎跳峡白水台报团一日游→香格里拉独克宗→松赞林寺→巴拉格宗→纳帕海公交环海→飞来寺→梅里雪山→德钦→孔雀山徒步一日游→独克宗→无底湖→稻城亚丁→318线玩上去到成都",
+    "note": "1月4日出发，单人，公共交通为主；虎跳峡+白水台报团一日游、孔雀山徒步一日游；路线顺序由用户指定。",
+    "exclude": [],
+    "day_float": 20
+  },
+  "method": "agglomerative(start-weighted coverage)",
+  "threshold": 0.2,
+  "max_plans": 5,
+  "plan_count": 5,
+  "qualified_source_count": 17,
+  "plans": [
+    {
+      "plan_id": 1,
+      "name": "丽江·昆明线",
+      "route": "丽江→昆明→大理→香格里拉→腾冲→芒市→玉龙雪山→蓝月谷",
+      "alt_stops": [],
+      "days_hint": "1-14天",
+      "score": 0.574,
+      "source_count": 5,
+      "commercial_count": 1,
+      "source_seqs": [
+        2,
+        3,
+        5,
+        10,
+        13
+      ],
+      "sources": [
+        {
+          "seq": 2,
+          "title": "帮粉丝优化一篇云南旅游攻略，全篇避雷干货",
+          "url": "https://www.xiaohongshu.com/explore/69e0ad83000000001a02710f?xsec_token=ABUQ_U_Aj4o5NocOyvUCYu4P_UrNPXcIJTpBM0nkH2D_E=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.5,
+          "days": 7,
+          "route": "昆明→大理→丽江→香格里拉"
+        },
+        {
+          "seq": 3,
+          "title": "云南5日游 | 丽江大理昆明，超详细旅游攻略，有这一篇就够了",
+          "url": "https://www.bilibili.com/video/BV1xS421o7bm",
+          "platform": "bilibili",
+          "initial_value": "一般",
+          "commercial": true,
+          "commercial_hints": [
+            "招募组队"
+          ],
+          "total": 0.497,
+          "days": 5,
+          "route": "丽江→大理→昆明"
+        },
+        {
+          "seq": 5,
+          "title": "玉龙雪山❗️不做攻略真的太多坑（含详细攻略",
+          "url": "https://www.xiaohongshu.com/explore/68dd09cc0000000007020852?xsec_token=ABTz07DAWk19V0Co8unZP-Dmf94P4UL6lJrWiF0JxlQBU=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.494,
+          "days": 1,
+          "route": "丽江→玉龙雪山→蓝月谷"
+        },
+        {
+          "seq": 10,
+          "title": "大学生云南旅游之丽江—香格里拉保姆级攻略！",
+          "url": "https://www.xiaohongshu.com/explore/642aaeb20000000013014de1?xsec_token=ABh-8_19IGl4m9gPGcPzuvEBvsoTtGgucr6nFYW3wDcA0=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.44,
+          "days": 5,
+          "route": "丽江→香格里拉"
+        },
+        {
+          "seq": 13,
+          "title": "云南旅行半个月总结的避坑指南！行程安排、花费明细、省钱妙招、游玩体验，一起聊聊吧！",
+          "url": "https://www.bilibili.com/video/BV1oM4m1m7J6",
+          "platform": "bilibili",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.407,
+          "days": 14,
+          "route": "昆明→丽江→大理→腾冲→芒市"
+        }
+      ]
+    },
+    {
+      "plan_id": 2,
+      "name": "稻城·成都线",
+      "route": "稻城→成都→康定→新都桥→理塘→香格里拉镇→雅安→雅江",
+      "alt_stops": [],
+      "days_hint": "5天",
+      "score": 0.498,
+      "source_count": 2,
+      "commercial_count": 2,
+      "source_seqs": [
+        1,
+        6
+      ],
+      "sources": [
+        {
+          "seq": 1,
+          "title": "成都去稻城亚丁旅游：2026年12月冬日雪域秘境指南",
+          "url": "http://m.woyts.com/gt/20197.html",
+          "platform": "web",
+          "initial_value": "一般",
+          "commercial": true,
+          "commercial_hints": [
+            "招募组队"
+          ],
+          "total": 0.539,
+          "days": 5,
+          "route": "成都→康定→新都桥→理塘→稻城→香格里拉镇→稻城亚丁"
+        },
+        {
+          "seq": 6,
+          "title": "四川稻城亚丁旅游怎么去，一篇讲透实用攻略",
+          "url": "https://www.ganzilvyou.com/ganzi/9343.html",
+          "platform": "web",
+          "initial_value": "一般",
+          "commercial": true,
+          "commercial_hints": [
+            "招募组队"
+          ],
+          "total": 0.455,
+          "days": 5,
+          "route": "成都→雅安→康定→新都桥→雅江→理塘→稻城→香格里拉镇"
+        }
+      ]
+    },
+    {
+      "plan_id": 3,
+      "name": "大理·洱海线",
+      "route": "大理→洱海→才村→龙龛→磻溪S弯→喜洲",
+      "alt_stops": [],
+      "days_hint": "1-2天",
+      "score": 0.481,
+      "source_count": 3,
+      "commercial_count": 0,
+      "source_seqs": [
+        7,
+        8,
+        20
+      ],
+      "sources": [
+        {
+          "seq": 7,
+          "title": "一图看懂洱海怎么玩，住哪！",
+          "url": "https://www.xiaohongshu.com/explore/65c73f1d000000002d0032c2?xsec_token=ABrY6ILOo0rtT804JC30hRuR2yB6Sa15Im6NxWv6jUxco=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.45,
+          "days": 2,
+          "route": "大理→洱海"
+        },
+        {
+          "seq": 8,
+          "title": "大理海西线交通攻略",
+          "url": "https://www.xiaohongshu.com/explore/696d0402000000001a034e0f?xsec_token=AB9fqSsN9XKXtEXoUPTEnBW0lSaZ4_L5sXCtXLJk_o6Y4=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.45,
+          "days": 1,
+          "route": "大理古城→才村→龙龛→磻溪S弯→喜洲"
+        },
+        {
+          "seq": 20,
+          "title": "大理VLOG ♡ 在有风的地方",
+          "url": "https://www.bilibili.com/video/BV1Sm4y1g7WK",
+          "platform": "bilibili",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.34,
+          "days": 0,
+          "route": "大理"
+        }
+      ]
+    },
+    {
+      "plan_id": 4,
+      "name": "松赞林寺·纳帕海线",
+      "route": "松赞林寺→纳帕海→独克宗→普达措",
+      "alt_stops": [],
+      "days_hint": "1-3天",
+      "score": 0.475,
+      "source_count": 2,
+      "commercial_count": 0,
+      "source_seqs": [
+        4,
+        9
+      ],
+      "sources": [
+        {
+          "seq": 4,
+          "title": "香格里拉旅游（3天2夜行程）不绕路打卡攻略！",
+          "url": "https://www.xiaohongshu.com/explore/69650bcd000000002103390a?xsec_token=AB4LNvlvwM9lwJ7ZwFFyX4-UeSsYfhRHSayyrKOUx9v1w=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.495,
+          "days": 3,
+          "route": "独克宗→松赞林寺→纳帕海→普达措"
+        },
+        {
+          "seq": 9,
+          "title": "🛵纳帕海+松赞林寺|免费全机位攻略(附路线",
+          "url": "https://www.xiaohongshu.com/explore/6ab7df6e0000000015001528?xsec_token=ABb-ZiFp9uaCC1U4FfZrK_tT_wHRyoZ0bJi2zVOD5YzH4=",
+          "platform": "xiaohongshu",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.443,
+          "days": 1,
+          "route": "松赞林寺→纳帕海"
+        }
+      ]
+    },
+    {
+      "plan_id": 5,
+      "name": "孔雀山·德钦线",
+      "route": "孔雀山→德钦→天心十二湖→香格里拉→巴拉格宗→奔子栏→飞来寺",
+      "alt_stops": [],
+      "days_hint": "1-3天",
+      "score": 0.459,
+      "source_count": 3,
+      "commercial_count": 2,
+      "source_seqs": [
+        11,
+        17,
+        18
+      ],
+      "sources": [
+        {
+          "seq": 11,
+          "title": "12.26孔雀山小环线徒步一日游实况&攻略",
+          "url": "https://hk.trip.com/moments/detail/deqin-2178-140014617/",
+          "platform": "web",
+          "initial_value": "一般",
+          "commercial": true,
+          "commercial_hints": [
+            "招募组队"
+          ],
+          "total": 0.43,
+          "days": 1,
+          "route": "德钦→孔雀山隧道→孔雀山小环线"
+        },
+        {
+          "seq": 17,
+          "title": "巴拉格宗 次娜卡 梅里雪山 孔雀山 三天轻徒步",
+          "url": "https://hd.8264.com/xianlu-190140",
+          "platform": "web",
+          "initial_value": "一般",
+          "commercial": false,
+          "commercial_hints": [],
+          "total": 0.377,
+          "days": 3,
+          "route": "香格里拉→巴拉格宗→奔子栏→飞来寺→孔雀山"
+        },
+        {
+          "seq": 18,
+          "title": "孔雀山徒步攻略｜闯入三江并流腹地的绿野仙踪",
+          "url": "https://hk.trip.com/moments/detail/deqin-2178-139255187",
+          "platform": "web",
+          "initial_value": "一般",
+          "commercial": true,
+          "commercial_hints": [
+            "招募组队"
+          ],
+          "total": 0.352,
+          "days": 1,
+          "route": "德钦→孔雀山垭口→天心十二湖"
+        }
+      ]
+    }
+  ],
+  "others": [
+    {
+      "name": "无底湖·独克宗线",
+      "route": "无底湖→独克宗→香格里拉→格咱乡",
+      "source_seqs": [
+        12,
+        19
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "success": true,
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T23:10:00+08:00",
+  "platform": "web",
+  "channel": "web_search",
+  "queries": [
+    "孔雀山徒步",
+    "无底湖",
+    "稻城亚丁冬季318"
+  ],
+  "count": 7,
+  "errors": [],
+  "items": [
+    {
+      "id": "web-kyushan-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "12.26孔雀山小环线徒步一日游实况&攻略",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/deqin-2178-140014617/",
+      "publish_time": "2026-12-26",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "孔雀山小环线徒步：德钦县城出发驾车约1.5-2小时，导航孔雀山隧道不進隧道左手上山；海拔3900-4100，小环线往返5-6km，爬升100-200m，走走停停约4.5h；上午光线好，18:00可看日照金山但冬季天黑早，需自驾/拼车；准备干粮热水帽子登山杖雪套。"
+    },
+    {
+      "id": "web-kyushan-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "孔雀山徒步攻略｜闯入三江并流腹地的绿野仙踪",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/deqin-2178-139255187",
+      "publish_time": "2026-12-15",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "孔雀山位于德钦与贡山交界的德贡公路旁，导航孔雀山隧道，不進隧道左转到垭口，有木屋咖啡。徒步约6-8km，爬升200-350m，最高约4100m，折返线。冬季带羽绒服、冰爪雪套，上午出发，午後起风起雾；可包车/拼车从德钦或香格里拉前往。"
+    },
+    {
+      "id": "web-wudi-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "总要在冬天来一次无底湖吧！",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/shangri-la-106-158791298",
+      "publish_time": "2026-12-20",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "香格里拉无底湖：距独克宗约100km车程2.5h，门票免费仅10元清洁费；冬季海拔3814m，环湖3km平缓轻徒步约2h，无餐厅小卖部需自带干粮热水；可小红书或当地找拼车；入口木桥、苔藓森林、观景台、湖畔牧场。"
+    },
+    {
+      "id": "web-wudi-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "香格里拉景点：无底湖（沃迪措）高原湖泊与环湖徒步",
+      "author": "blisstravel",
+      "url": "https://blisstravel.life/zh/blogs/travel-guide/wudi-lake-shangri-la",
+      "publish_time": "2026-12-01",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "无底湖在香格里拉格咱乡迪隆雪山腹地，海拔约3800m，由两个高原湖组成，环湖约5km需2-3h，免费入场开放08:00-21:00，有游客遇村民收30元/人清洁费；市区包车约148分钟，最后约30km碎石路；9点前湖面平静。"
+    },
+    {
+      "id": "web-aden-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "成都去稻城亚丁旅游：2026年12月冬日雪域秘境指南",
+      "author": "四川中青旅",
+      "url": "http://m.woyts.com/gt/20197.html",
+      "publish_time": "2026-12-01",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "稻城亚丁冬季淡季门票120+观光车120，售票8:20-15:50，门票两日有效二次观光车半价60；11月下旬至次年4月中旬长线牛奶海五色海封闭，短线冲古寺珍珠海与中线洛绒牛场开放；住香格里拉镇海拔2900m；冲古寺到洛绒牛场电瓶车往返80单程50；香格里拉市到稻城有香稻公路约300km 6-7h拼车300-400元经无底湖；成都到稻城大巴新南门约300元分两天。"
+    },
+    {
+      "id": "web-aden-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "四川稻城亚丁旅游怎么去，一篇讲透实用攻略",
+      "author": "甘孜旅游",
+      "url": "https://www.ganzilvyou.com/ganzi/9343.html",
+      "publish_time": "2026-11-20",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "稻城县城海拔3750m，香格里拉镇（日瓦）海拔2900m离景区大门近；成都新南门到稻城大巴约270-300元需两天经318雅安康定新都桥雅江理塘；稻城县城到香格里拉镇拼车40-50元/人；香格里拉市经香稻公路到稻城约300km6-7h，拼车300-400元，途中经无底湖。"
+    },
+    {
+      "id": "web-bala-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "巴拉格宗 次娜卡 梅里雪山 孔雀山 三天轻徒步",
+      "author": "8264",
+      "url": "https://hd.8264.com/xianlu-190140",
+      "publish_time": "2026-12-05",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "巴拉格宗国家4A景区，香格里拉尼西乡，格宗雪山5545m，核心看点千年菩提树、1300年巴拉古藏寨、香巴拉佛塔、香格里拉大峡谷，海拔相对低适合首日适应；独克宗东门集合车程约1h到景区。"
+    }
+  ]
+}

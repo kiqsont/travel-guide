@@ -176,7 +176,12 @@ def read_text(path, what):
 def load_template(path):
     raw = read_text(path, "骨架模板")
     tpl = Template(raw)
-    missing = [k for k in REQUIRED_KEYS if k not in tpl.get_identifiers()]
+    # Python 3.11+ 有 get_identifiers()；3.9/3.10 用正则兜底提取 $var / ${var}
+    if hasattr(tpl, "get_identifiers"):
+        ids = tpl.get_identifiers()
+    else:
+        ids = set(re.findall(r"\$\{?(\w+)\}?", raw))
+    missing = [k for k in REQUIRED_KEYS if k not in ids]
     if missing:
         die("骨架模板缺少占位符 %s：%s"
             % ("/".join("$" + k for k in missing), path))

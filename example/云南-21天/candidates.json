@@ -1,0 +1,587 @@
+{
+  "success": true,
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T23:03:58",
+  "count": 20,
+  "errors": [],
+  "items": [
+    {
+      "id": "bili-BV1xS421o7bm",
+      "platform": "bilibili",
+      "channel": "bili_search",
+      "title": "云南5日游 | 丽江大理昆明，超详细旅游攻略，有这一篇就够了",
+      "author": "码语者和杰妮",
+      "author_id": "1325062933",
+      "url": "https://www.bilibili.com/video/BV1xS421o7bm",
+      "publish_time": "2024-06-29",
+      "metrics": {
+        "likes": 8554,
+        "collects": 15228,
+        "comments": 632,
+        "shares": 9200,
+        "plays": 595581,
+        "danmaku": 149
+      },
+      "media_type": "video",
+      "bvid": "BV1xS421o7bm",
+      "aid": 1505985433,
+      "cid": 1599596856,
+      "pages": 1,
+      "duration_sec": 688,
+      "desc": "1）是丽大昆，不丽大昆，顺序不能发\n2）丽大昆这条线路，需要安排至少5天，丽江2天，大理2天，昆明1天。\n3）丽江到大理，拼车方便；大理到昆明是高铁\n4）玉龙雪山的门票，提前一天抢票\n5）丽江住宿：可以选择古镇里的木质老房子民宿，还是有一个古镇外的酒店\n6）日照金山，秋冬季节看到的概率大一些\n7）大理，洱海海景房要去体验的\n8）环洱海的交通方式：人多租车或是包车，人少可以考虑环海巴士，小电驴随意\n9）洱海：分东西两个部分，分开玩\n10）昆明：篆新市场买菌子，昆明老街买鲜花饼，斗南买鲜花",
+      "text": "云南5日游 | 丽江大理昆明，超详细旅游攻略，有这一篇就够了\n1）是丽大昆，不丽大昆，顺序不能发\n2）丽大昆这条线路，需要安排至少5天，丽江2天，大理2天，昆明1天。\n3）丽江到大理，拼车方便；大理到昆明是高铁\n4）玉龙雪山的门票，提前一天抢票\n5）丽江住宿：可以选择古镇里的木质老房子民宿，还是有一个古镇外的酒店\n6）日照金山，秋冬季节看到的概率大一些\n7）大理，洱海海景房要去体验的\n8）环洱海的交通方式：人多租车或是包车，人少可以考虑环海巴士，小电驴随意\n9）洱海：分东西两个部分，分开玩\n10）昆明：篆新市场买菌子，昆明老街买鲜花饼，斗南买鲜花",
+      "guide_hits": 4,
+      "has_subtitle": false,
+      "extracted": {
+        "destination": "丽江、大理、昆明",
+        "days": 5,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "中等",
+        "route": "丽江→大理→昆明"
+      }
+    },
+    {
+      "id": "bili-BV1Sm4y1g7WK",
+      "platform": "bilibili",
+      "channel": "bili_search",
+      "title": "大理VLOG ♡ 在有风的地方",
+      "author": "YIWWWWEN",
+      "author_id": "32516392",
+      "url": "https://www.bilibili.com/video/BV1Sm4y1g7WK",
+      "publish_time": "2023-10-12",
+      "metrics": {
+        "likes": 17098,
+        "collects": 9404,
+        "comments": 595,
+        "shares": 2643,
+        "plays": 521354,
+        "danmaku": 1165
+      },
+      "media_type": "video",
+      "bvid": "BV1Sm4y1g7WK",
+      "aid": 704606487,
+      "cid": 1296913973,
+      "pages": 1,
+      "duration_sec": 1526,
+      "desc": "自从年初看了去有风的地方，就决定今年一定要去一次大理～\n这趟旅行直接让大理成了我国内最喜欢的城市TOP3！\n这个vlog就把我国庆假期的快乐记录下来分享给你们～\n希望你们可以喜欢这次的视频 ♡ \n\n🧣@YIWWWWEN",
+      "text": "大理VLOG ♡ 在有风的地方\n自从年初看了去有风的地方，就决定今年一定要去一次大理～\n这趟旅行直接让大理成了我国内最喜欢的城市TOP3！\n这个vlog就把我国庆假期的快乐记录下来分享给你们～\n希望你们可以喜欢这次的视频 ♡ \n\n🧣@YIWWWWEN",
+      "guide_hits": 0,
+      "has_subtitle": false,
+      "extracted": {
+        "destination": "大理",
+        "days": 0,
+        "travel_style": "自由行",
+        "travel_type": "",
+        "month": [
+          10
+        ],
+        "budget": "",
+        "route": "大理"
+      }
+    },
+    {
+      "id": "bili-BV1oM4m1m7J6",
+      "platform": "bilibili",
+      "channel": "bili_search",
+      "title": "云南旅行半个月总结的避坑指南！行程安排、花费明细、省钱妙招、游玩体验，一起聊聊吧！",
+      "author": "蓝猫红兔慢游记",
+      "author_id": "19618833",
+      "url": "https://www.bilibili.com/video/BV1oM4m1m7J6",
+      "publish_time": "2024-06-28",
+      "metrics": {
+        "likes": 204,
+        "collects": 230,
+        "comments": 22,
+        "shares": 48,
+        "plays": 7723,
+        "danmaku": 11
+      },
+      "media_type": "video",
+      "bvid": "BV1oM4m1m7J6",
+      "aid": 1305934842,
+      "cid": 1598566070,
+      "pages": 1,
+      "duration_sec": 652,
+      "desc": "2024年的3月，蓝猫红兔来了一场为期两周的云南行。\n这个视频和大家聊一聊我们这两周走过的路、踩过的坑、总结的经验。\n视频会分为以下几个部分：行程安排、花费明细、省钱避坑小妙招、游玩体验和推荐。\n我们的路线是：昆明-丽江-大理-腾冲-芒市\n除了芒市（在硬盘里了，很快安排），其他目的地的vlog都已经上线啦，感兴趣的小伙伴快来捧场吧。",
+      "text": "云南旅行半个月总结的避坑指南！行程安排、花费明细、省钱妙招、游玩体验，一起聊聊吧！\n2024年的3月，蓝猫红兔来了一场为期两周的云南行。\n这个视频和大家聊一聊我们这两周走过的路、踩过的坑、总结的经验。\n视频会分为以下几个部分：行程安排、花费明细、省钱避坑小妙招、游玩体验和推荐。\n我们的路线是：昆明-丽江-大理-腾冲-芒市\n除了芒市（在硬盘里了，很快安排），其他目的地的vlog都已经上线啦，感兴趣的小伙伴快来捧场吧。",
+      "guide_hits": 4,
+      "has_subtitle": false,
+      "extracted": {
+        "destination": "昆明、丽江、大理、腾冲、芒市",
+        "days": 14,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [
+          3
+        ],
+        "budget": "经济",
+        "route": "昆明→丽江→大理→腾冲→芒市"
+      }
+    },
+    {
+      "id": "xhs-69f0a31a000000001a036295",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "如果去云南只推荐一个地方，那一定是这里！！！",
+      "author": "陈小凡",
+      "author_id": "5e78748700000000010034fd",
+      "url": "https://www.xiaohongshu.com/explore/69f0a31a000000001a036295?xsec_token=AB9XvksCqdwJddvfNdPpjsi4gdMu0Sfly1WSS2Hxabz_4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 37983,
+        "collects": 28655,
+        "comments": 870,
+        "shares": 15977
+      },
+      "media_type": "note",
+      "text": "如果去云南只推荐一个地方，那一定是这里！！！",
+      "extracted": {
+        "destination": "云南",
+        "days": 0,
+        "travel_style": "摄影",
+        "travel_type": "",
+        "month": [],
+        "budget": "",
+        "route": ""
+      }
+    },
+    {
+      "id": "xhs-6902041b0000000005032d99",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "被《国家地理》评为“云南最后的秘境”太美了",
+      "author": "李慕白",
+      "author_id": "5d046358000000001003e25e",
+      "url": "https://www.xiaohongshu.com/explore/6902041b0000000005032d99?xsec_token=ABE487Fh1EtKH_a89wKEyait9aTdThtN4RQTiOTLfpzPw=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 28975,
+        "collects": 10738,
+        "comments": 460,
+        "shares": 2963
+      },
+      "media_type": "note",
+      "text": "被《国家地理》评为“云南最后的秘境”太美了",
+      "extracted": {
+        "destination": "云南",
+        "days": 0,
+        "travel_style": "摄影",
+        "travel_type": "",
+        "month": [],
+        "budget": "",
+        "route": ""
+      }
+    },
+    {
+      "id": "xhs-642aaeb20000000013014de1",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "大学生云南旅游之丽江—香格里拉保姆级攻略！",
+      "author": "浆果甜甜依",
+      "author_id": "5c1a8269000000000701044f",
+      "url": "https://www.xiaohongshu.com/explore/642aaeb20000000013014de1?xsec_token=ABh-8_19IGl4m9gPGcPzuvEBvsoTtGgucr6nFYW3wDcA0=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 17351,
+        "collects": 14107,
+        "comments": 344,
+        "shares": 3202
+      },
+      "media_type": "note",
+      "text": "大学生云南旅游之丽江—香格里拉保姆级攻略！",
+      "extracted": {
+        "destination": "丽江、香格里拉",
+        "days": 5,
+        "travel_style": "穷游",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "穷游",
+        "route": "丽江→香格里拉"
+      }
+    },
+    {
+      "id": "xhs-65c73f1d000000002d0032c2",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "一图看懂洱海怎么玩，住哪！",
+      "author": "青沐旅行",
+      "author_id": "65597d2f000000000802d160",
+      "url": "https://www.xiaohongshu.com/explore/65c73f1d000000002d0032c2?xsec_token=ABrY6ILOo0rtT804JC30hRuR2yB6Sa15Im6NxWv6jUxco=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 24221,
+        "collects": 24436,
+        "comments": 1056,
+        "shares": 10370
+      },
+      "media_type": "note",
+      "text": "一图看懂洱海怎么玩，住哪！",
+      "extracted": {
+        "destination": "大理、洱海",
+        "days": 2,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "",
+        "route": "大理→洱海"
+      }
+    },
+    {
+      "id": "xhs-69e0ad83000000001a02710f",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "帮粉丝优化一篇云南旅游攻略，全篇避雷干货",
+      "author": "阿牛在滇疯",
+      "author_id": "5d244f3d0000000016035775",
+      "url": "https://www.xiaohongshu.com/explore/69e0ad83000000001a02710f?xsec_token=ABUQ_U_Aj4o5NocOyvUCYu4P_UrNPXcIJTpBM0nkH2D_E=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 17148,
+        "collects": 21910,
+        "comments": 507,
+        "shares": 4097
+      },
+      "media_type": "note",
+      "text": "帮粉丝优化一篇云南旅游攻略，全篇避雷干货",
+      "extracted": {
+        "destination": "云南",
+        "days": 7,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "中等",
+        "route": "昆明→大理→丽江→香格里拉"
+      }
+    },
+    {
+      "id": "xhs-6a4a4bae000000001101a557",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "店员：这个很毒！千万不能偷吃啊！！！",
+      "author": "一碗叉烧又",
+      "author_id": "6736e6cb0000000008009e56",
+      "url": "https://www.xiaohongshu.com/explore/6a4a4bae000000001101a557?xsec_token=AByxxKIg7YPEUSPyvkM0f8KPVhtZNuUTWXHjaxasuqtZo=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 15767,
+        "collects": 1699,
+        "comments": 93,
+        "shares": 136
+      },
+      "media_type": "note",
+      "text": "店员：这个很毒！千万不能偷吃啊！！！",
+      "extracted": {
+        "destination": "云南",
+        "days": 0,
+        "travel_style": "美食",
+        "travel_type": "",
+        "month": [],
+        "budget": "",
+        "route": ""
+      }
+    },
+    {
+      "id": "xhs-69650bcd000000002103390a",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "香格里拉旅游（3天2夜行程）不绕路打卡攻略！",
+      "author": "Zouya0",
+      "author_id": "5b8798417702e2000140a05c",
+      "url": "https://www.xiaohongshu.com/explore/69650bcd000000002103390a?xsec_token=AB4LNvlvwM9lwJ7ZwFFyX4-UeSsYfhRHSayyrKOUx9v1w=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 7567,
+        "collects": 6592,
+        "comments": 61,
+        "shares": 3460
+      },
+      "media_type": "note",
+      "text": "香格里拉旅游（3天2夜行程）不绕路打卡攻略！",
+      "extracted": {
+        "destination": "香格里拉",
+        "days": 3,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "中等",
+        "route": "独克宗→松赞林寺→纳帕海→普达措"
+      }
+    },
+    {
+      "id": "xhs-696d0402000000001a034e0f",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "大理海西线交通攻略",
+      "author": "ush_iqi",
+      "author_id": "5f773549000000000101d30d",
+      "url": "https://www.xiaohongshu.com/explore/696d0402000000001a034e0f?xsec_token=AB9fqSsN9XKXtEXoUPTEnBW0lSaZ4_L5sXCtXLJk_o6Y4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 13228,
+        "collects": 13244,
+        "comments": 551,
+        "shares": 4871
+      },
+      "media_type": "note",
+      "text": "大理海西线交通攻略",
+      "extracted": {
+        "destination": "大理",
+        "days": 1,
+        "travel_style": "骑行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "",
+        "route": "大理古城→才村→龙龛→磻溪S弯→喜洲"
+      }
+    },
+    {
+      "id": "xhs-68dd09cc0000000007020852",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "玉龙雪山❗️不做攻略真的太多坑（含详细攻略",
+      "author": "Chopin Lin",
+      "author_id": "5e0f13cb00000000010080f8",
+      "url": "https://www.xiaohongshu.com/explore/68dd09cc0000000007020852?xsec_token=ABTz07DAWk19V0Co8unZP-Dmf94P4UL6lJrWiF0JxlQBU=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6913,
+        "collects": 8595,
+        "comments": 830,
+        "shares": 4092
+      },
+      "media_type": "note",
+      "text": "玉龙雪山❗️不做攻略真的太多坑（含详细攻略",
+      "extracted": {
+        "destination": "丽江、玉龙雪山",
+        "days": 1,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "中等",
+        "route": "丽江→玉龙雪山→蓝月谷"
+      }
+    },
+    {
+      "id": "xhs-6ab7df6e0000000015001528",
+      "platform": "xiaohongshu",
+      "channel": "spider_xhs",
+      "title": "🛵纳帕海+松赞林寺|免费全机位攻略(附路线",
+      "author": "Hinoo：）",
+      "author_id": "5c701d21000000001103513e",
+      "url": "https://www.xiaohongshu.com/explore/6ab7df6e0000000015001528?xsec_token=ABb-ZiFp9uaCC1U4FfZrK_tT_wHRyoZ0bJi2zVOD5YzH4=",
+      "publish_time": "",
+      "metrics": {
+        "likes": 6414,
+        "collects": 7014,
+        "comments": 368,
+        "shares": 4428
+      },
+      "media_type": "note",
+      "text": "🛵纳帕海+松赞林寺|免费全机位攻略(附路线",
+      "extracted": {
+        "destination": "香格里拉",
+        "days": 1,
+        "travel_style": "骑行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "",
+        "route": "松赞林寺→纳帕海"
+      }
+    },
+    {
+      "id": "web-aden-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "成都去稻城亚丁旅游：2026年12月冬日雪域秘境指南",
+      "author": "四川中青旅",
+      "url": "http://m.woyts.com/gt/20197.html",
+      "publish_time": "2026-12-01",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "稻城亚丁冬季淡季门票120+观光车120，售票8:20-15:50，门票两日有效二次观光车半价60；11月下旬至次年4月中旬长线牛奶海五色海封闭，短线冲古寺珍珠海与中线洛绒牛场开放；住香格里拉镇海拔2900m；冲古寺到洛绒牛场电瓶车往返80单程50；香格里拉市到稻城有香稻公路约300km 6-7h拼车300-400元经无底湖；成都到稻城大巴新南门约300元分两天。",
+      "extracted": {
+        "destination": "稻城亚丁、成都",
+        "days": 5,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [
+          12,
+          1,
+          2
+        ],
+        "budget": "经济",
+        "route": "成都→康定→新都桥→理塘→稻城→香格里拉镇→稻城亚丁"
+      }
+    },
+    {
+      "id": "web-aden-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "四川稻城亚丁旅游怎么去，一篇讲透实用攻略",
+      "author": "甘孜旅游",
+      "url": "https://www.ganzilvyou.com/ganzi/9343.html",
+      "publish_time": "2026-11-20",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "稻城县城海拔3750m，香格里拉镇（日瓦）海拔2900m离景区大门近；成都新南门到稻城大巴约270-300元需两天经318雅安康定新都桥雅江理塘；稻城县城到香格里拉镇拼车40-50元/人；香格里拉市经香稻公路到稻城约300km6-7h，拼车300-400元，途中经无底湖。",
+      "extracted": {
+        "destination": "稻城亚丁、成都",
+        "days": 5,
+        "travel_style": "自由行",
+        "travel_type": "公共交通",
+        "month": [],
+        "budget": "经济",
+        "route": "成都→雅安→康定→新都桥→雅江→理塘→稻城→香格里拉镇"
+      }
+    },
+    {
+      "id": "web-kyushan-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "12.26孔雀山小环线徒步一日游实况&攻略",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/deqin-2178-140014617/",
+      "publish_time": "2026-12-26",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "孔雀山小环线徒步：德钦县城出发驾车约1.5-2小时，导航孔雀山隧道不進隧道左手上山；海拔3900-4100，小环线往返5-6km，爬升100-200m，走走停停约4.5h；上午光线好，18:00可看日照金山但冬季天黑早，需自驾/拼车；准备干粮热水帽子登山杖雪套。",
+      "extracted": {
+        "destination": "德钦、孔雀山",
+        "days": 1,
+        "travel_style": "徒步",
+        "travel_type": "自驾",
+        "month": [
+          12,
+          1
+        ],
+        "budget": "经济",
+        "route": "德钦→孔雀山隧道→孔雀山小环线"
+      }
+    },
+    {
+      "id": "web-kyushan-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "孔雀山徒步攻略｜闯入三江并流腹地的绿野仙踪",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/deqin-2178-139255187",
+      "publish_time": "2026-12-15",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "孔雀山位于德钦与贡山交界的德贡公路旁，导航孔雀山隧道，不進隧道左转到垭口，有木屋咖啡。徒步约6-8km，爬升200-350m，最高约4100m，折返线。冬季带羽绒服、冰爪雪套，上午出发，午後起风起雾；可包车/拼车从德钦或香格里拉前往。",
+      "extracted": {
+        "destination": "德钦、孔雀山",
+        "days": 1,
+        "travel_style": "徒步",
+        "travel_type": "包车",
+        "month": [],
+        "budget": "经济",
+        "route": "德钦→孔雀山垭口→天心十二湖"
+      }
+    },
+    {
+      "id": "web-wudi-2",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "香格里拉景点：无底湖（沃迪措）高原湖泊与环湖徒步",
+      "author": "blisstravel",
+      "url": "https://blisstravel.life/zh/blogs/travel-guide/wudi-lake-shangri-la",
+      "publish_time": "2026-12-01",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "无底湖在香格里拉格咱乡迪隆雪山腹地，海拔约3800m，由两个高原湖组成，环湖约5km需2-3h，免费入场开放08:00-21:00，有游客遇村民收30元/人清洁费；市区包车约148分钟，最后约30km碎石路；9点前湖面平静。",
+      "extracted": {
+        "destination": "香格里拉、无底湖",
+        "days": 1,
+        "travel_style": "徒步",
+        "travel_type": "包车",
+        "month": [],
+        "budget": "经济",
+        "route": "香格里拉→格咱乡→无底湖"
+      }
+    },
+    {
+      "id": "web-wudi-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "总要在冬天来一次无底湖吧！",
+      "author": "trip moments",
+      "url": "https://hk.trip.com/moments/detail/shangri-la-106-158791298",
+      "publish_time": "2026-12-20",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "香格里拉无底湖：距独克宗约100km车程2.5h，门票免费仅10元清洁费；冬季海拔3814m，环湖3km平缓轻徒步约2h，无餐厅小卖部需自带干粮热水；可小红书或当地找拼车；入口木桥、苔藓森林、观景台、湖畔牧场。",
+      "extracted": {
+        "destination": "香格里拉、无底湖",
+        "days": 1,
+        "travel_style": "徒步",
+        "travel_type": "包车",
+        "month": [
+          12,
+          1,
+          2
+        ],
+        "budget": "经济",
+        "route": "独克宗→无底湖"
+      }
+    },
+    {
+      "id": "web-bala-1",
+      "platform": "web",
+      "channel": "web_search",
+      "title": "巴拉格宗 次娜卡 梅里雪山 孔雀山 三天轻徒步",
+      "author": "8264",
+      "url": "https://hd.8264.com/xianlu-190140",
+      "publish_time": "2026-12-05",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "media_type": "note",
+      "text": "巴拉格宗国家4A景区，香格里拉尼西乡，格宗雪山5545m，核心看点千年菩提树、1300年巴拉古藏寨、香巴拉佛塔、香格里拉大峡谷，海拔相对低适合首日适应；独克宗东门集合车程约1h到景区。",
+      "extracted": {
+        "destination": "香格里拉、巴拉格宗、梅里雪山、孔雀山",
+        "days": 3,
+        "travel_style": "徒步",
+        "travel_type": "报团",
+        "month": [],
+        "budget": "中等",
+        "route": "香格里拉→巴拉格宗→奔子栏→飞来寺→孔雀山"
+      }
+    }
+  ]
+}
