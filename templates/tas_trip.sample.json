@@ -1,0 +1,182 @@
+{
+ "trip": {
+  "name": "粤北赏秋 3天2晚",
+  "subtitle": "广州出发 · 银杏红叶双线",
+  "from_to": "广州南 - 韶关",
+  "days": 3,
+  "budget": 1500,
+  "weather": "8~21°C 晴"
+ },
+ "team": [
+  {
+   "name": "我"
+  },
+  {
+   "name": "妈妈",
+   "age": 56,
+   "notes": "少走路"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "theme": "广州 → 南雄 · 帽子峰银杏",
+   "items": [
+    {
+     "icon": "🚄",
+     "title": "高铁出发",
+     "desc": "08:12 G6032 广州南→韶关 1h05 ¥104.5",
+     "cost": 105,
+     "platform": "12306",
+     "status": "confirmed"
+    },
+    {
+     "icon": "🚌",
+     "title": "韶关转南雄",
+     "desc": "韶关站→南雄班车 1h40 ¥38（整点发车）",
+     "cost": 38,
+     "platform": "高德",
+     "status": "pending"
+    },
+    {
+     "icon": "🍜",
+     "title": "南雄午餐",
+     "desc": "12:30 梅岭鹅王 人均 ¥45 无需排队",
+     "cost": 45,
+     "platform": "大众点评",
+     "status": "pending",
+     "note": "妈妈不能吃辣，点清汤锅"
+    },
+    {
+     "icon": "🍂",
+     "title": "帽子峰林场",
+     "desc": "14:00 入园 门票 ¥50 黄金大道 2h 体力 ●●○",
+     "cost": 50,
+     "platform": "高德",
+     "status": "confirmed"
+    },
+    {
+     "icon": "🏨",
+     "title": "入住坪田",
+     "desc": "18:30 坪田民宿 人均 ¥120/晚",
+     "cost": 120,
+     "platform": "携程",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "day": 2,
+   "theme": "坪田古银杏群 · 冯屋村",
+   "items": [
+    {
+     "icon": "🍂",
+     "title": "坪田银杏群",
+     "desc": "08:30 免费 古银杏 3h 体力 ●●○",
+     "cost": 0,
+     "platform": "高德",
+     "status": "confirmed"
+    },
+    {
+     "icon": "🍚",
+     "title": "农家午餐",
+     "desc": "12:00 冯屋村农家菜 人均 ¥40",
+     "cost": 40,
+     "platform": "大众点评",
+     "status": "pending"
+    },
+    {
+     "icon": "🏯",
+     "title": "珠玑古巷",
+     "desc": "14:30 门票 ¥40 停留 1.5h",
+     "cost": 40,
+     "platform": "高德",
+     "status": "confirmed"
+    },
+    {
+     "icon": "🏨",
+     "title": "住宿坪田",
+     "desc": "19:00 民宿 人均 ¥120/晚",
+     "cost": 120,
+     "platform": "携程",
+     "status": "pending"
+    }
+   ]
+  },
+  {
+   "day": 3,
+   "theme": "南雄 → 广州",
+   "items": [
+    {
+     "icon": "🚌",
+     "title": "返韶关",
+     "desc": "09:00 班车 1h40 ¥38",
+     "cost": 38,
+     "platform": "高德",
+     "status": "pending"
+    },
+    {
+     "icon": "🚄",
+     "title": "高铁回程",
+     "desc": "13:20 G6035 韶关→广州南 ¥104.5",
+     "cost": 105,
+     "platform": "12306",
+     "status": "confirmed"
+    }
+   ]
+  }
+ ],
+ "foods": [
+  {
+   "name": "梅岭鹅王",
+   "shop": "南雄梅岭鹅王(总店)",
+   "price": "45元",
+   "keyword": "南雄梅岭鹅王"
+  },
+  {
+   "name": "腊鸭",
+   "shop": "坪田农家菜",
+   "price": "38元",
+   "keyword": "南雄腊鸭"
+  },
+  {
+   "name": "银杏炖鸡",
+   "shop": "帽子峰林场食堂",
+   "price": "58元",
+   "keyword": "帽子峰银杏炖鸡"
+  }
+ ],
+ "budget": [
+  {
+   "label": "往返高铁",
+   "cost": 210
+  },
+  {
+   "label": "当地交通",
+   "cost": 114
+  },
+  {
+   "label": "住宿2晚",
+   "cost": 240
+  },
+  {
+   "label": "门票",
+   "cost": 90
+  },
+  {
+   "label": "餐饮",
+   "cost": 289
+  }
+ ],
+ "tips": [
+  "韶关站到南雄班车整点发车，别错过 14:00 那班",
+  "坪田住宿在银杏季周末需提前两周订",
+  "帽子峰门口有摆渡车，老人不建议徒步上山"
+ ],
+ "checklist": [
+  "身份证",
+  "薄羽绒+抓绒（早晚 8°C）",
+  "防滑鞋（林场落叶湿滑）",
+  "充电宝"
+ ]
+}

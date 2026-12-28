@@ -1,0 +1,18 @@
+# travel-guide 运行依赖
+
+# skill 脚本本身
+markdown>=3.4
+requests>=2.31
+
+# L1 小红书（tools/Spider_XHS，上游 requirements.txt + 代码实际用到的 cryptography）
+PyExecJS
+curl_cffi==0.15.0
+loguru
+python-dotenv
+retry
+openpyxl
+aiohttp
+opencv-python
+numpy
+qrcode
+cryptography

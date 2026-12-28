@@ -1,0 +1,21 @@
+# 本地密钥与登录态（绝不入库）
+.env
+*.env
+_live_session.json
+creator_cookie.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 运行产物
+tools/Spider_XHS/datas/
+frames/
+*.log
+.DS_Store
+Thumbs.db
+
+# 说明：tools/Spider_XHS/node_modules 已随仓库提交（crypto-js，约 0.6MB），
+# 这样 clone 后无需 npm install 即可运行小红书签名。
